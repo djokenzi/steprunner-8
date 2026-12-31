@@ -1,0 +1,16 @@
+{
+ "pageData": {
+  "tabs": [
+   {
+    "tabName": "OSC",
+    "fnKeyIndex": 0,
+    "fnKeySubIndex": 0
+   },
+   {
+    "tabName": "ENV",
+    "fnKeyIndex": 1,
+    "fnKeySubIndex": 0
+   }
+  ]
+ }
+}

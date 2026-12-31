@@ -1,5 +1,7 @@
 # StepRunner-8 MPC Mapper — User Guide
 
+> **For StepRunner-8 1.x.** Version 2 links parameters itself on its [SETUP tab](MANUAL.md#3-the-setup-tab) and does not need the Mapper.
+
 **StepRunner-8 MPC Mapper** is a small editor that runs in your web browser:
 **[open the StepRunner-8 MPC Mapper](https://djokenzi.github.io/steprunner-8/mpcmap.html)**. Nothing to install.
 See it in action in the [demo video on YouTube](https://www.youtube.com/watch?v=wTp898KZE78).

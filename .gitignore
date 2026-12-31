@@ -1,2 +1,4 @@
 build/
 dist/
+theme-editor/bin/
+__pycache__/

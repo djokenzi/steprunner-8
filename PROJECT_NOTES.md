@@ -4,7 +4,7 @@
 Step Seq. Developed in `mpc-vst-plugins/poc/steprunner8/` (nothing outside it is changed) and published as its own GitHub
 repo; the build needs an mpc-vst-plugins checkout (`MPC_VST`, default `../..`).
 
-Status: v1.2.0 (in development, local only, not published): STOP CC pad, RND RATCHETS draws the resolution, PATTERN / TRACK / STEP EDIT page 2 (◀ ▶), EUCLIDIAN generators A and B, TRACK VALUES, SHIFT, CC 6 / CC 7. v1.1.1 (2026-10-13), tested on MPC Live 3.9.1.2: low-RAM skin (opening the window took 25-30% of the MPC's RAM); not yet tried on the device. v1.1.0: every PATTERN has its own eight STATEs.
+Status: v2.0.0 (build 5), tested on an MPC Live (first generation). Built with the official MPC Plugin SDK; source in `src/`, `skin/`, `presets/`, `tests/`. The Theme Editor is in `theme-editor/`. Sections above "History" that name CREATE DEFAULT MAP, FETCH, the old SETUP screen or MIDI CC numbers describe 1.x; `docs/MANUAL.md` is the current reference.
 v1.0.0 (2026-10-10) = Trig Seq v2.12.0 renamed: released on GitHub (djokenzi/steprunner-8), tested on the device, in the catalog.
 
 ## What it does
@@ -247,7 +247,21 @@ Parameters are a window onto the pattern. STEPS tab, top to bottom:
 StepRunner-8 continues Trig Seq (`poc/trigseq/`, VST id `TrSq`, last version v2.12.0). The whole Trig Seq history
 (v1.x and v2.x) is in `PROJECT_HISTORY.md`; here only StepRunner-8 versions.
 
-### v1.2.0 (in development)
+### v2.0.0 (2026-12-27)
+- Built with the official MPC Plugin SDK, from the public v1.2.0 (not the local 1.2.1). Folders: `src/` (plugin), `skin/` (screen sources),
+  `skins/` (generated, do not edit), `tests/`. Pin mpc-vst-plugins to c16b824 for the skin. The engine, wrapper and chunk are 1.2.0's; its AEffect
+  description is the SDK's now, and libasound is opened with dlopen (`alsa_out.h`). uid "SR-8" and the TSq3 chunk are kept, so old projects load.
+- LINK tab: `target_link.h` (finds plugins, reads Q-Link pages, writes parameters), `links.hpp` (lanes, tab, saving). Not part of the SDK's host contract.
+  - A lane's events carry `Event::lane`; `flush()` hands those of a linked lane to `lk_send` instead of ALSA.
+  - `Seq::link_v` is the linked parameter's own value + 1 and stands in for `ccb` (`base_of`). It is outside Track: no undo, patterns or states.
+  - `tl::between` sits in front of the target's dispatcher to see effClose; a write in progress is waited for. So a removed target is never written to.
+  - The scan runs on its own thread, only while scanning; the host is called from processReplacing only. After a load: looks after 1.5, 8, 20 and 40 s.
+  - Chunk lines `J` (targets) and `L` (links); 1.x skips them.
+  - Two copies of one plugin are told apart by 32 of their values.
+- Parameters 354..420 appended (`lk_*`), all not automatable.
+- Not known: whether the target's screen follows a lock (audioMasterAutomate is not sent for it, it could record automation).
+
+### v1.2.0
 - Manual screenshots retaken on 2026-10-19 over MPC Remote (new pages: left page 2, TRACK VALUES, EUCLIDIAN B); README lists eight CC locks and the four directions.
 - RND RATCHETS also draws RATCHET RESOLUTION (AUTO, 1/16 .. 1/80) for each selected step; a step that gets one hit gets
   AUTO.
@@ -491,3 +505,147 @@ mappings). Research only, none of this is in the code yet.
 
 - Configurable CC numbers (currently fixed 20–24 in `CC_NUM`), a sixth CC (25), random settings per generator/track and seed (as in Step Seq), playhead display on trigs, copy/paste of tracks and pages, swing, micro-timing, retrig,
   more patterns, colors/images for the playhead (requires `"art": "html"`).
+
+## Alternative skins (2026-12-27)
+`skin/themes/themes.py <mpc-vst-plugins> <out> [name ...]` builds Hairline, Daylight, Afterhours, Rack, Walnut, Glass and the Daylight family (Frost, Paper, Blossom, Nightlight, Harbour, Ember, Carbon) from the one `layout.conf`:
+colours and control kinds are in `THEMES`. A layout change therefore reaches every skin; rebuild them after one. Fonts are SIL OFL (`skin/themes/fonts`).
+`--knob-names` draws the knob names in the skin font (a picture per name inside the knob control; values stay live text in the MPC font).
+
+### v2.0.0, the release (2026-12-29; build 5 of 2026-12-30)
+The build made as 2.20.0, with the number 2.0.0 (owner's wish). The numbers 2.0.0 to 2.20.0 below and in the code's comments are development builds; the 2.0.0 of 2026-12-27 is a different, much older build.
+
+### v2.20.0 (2026-12-29), not device-tested
+Same parameters and skin as 2.19.0 (every 2.19.0 theme fits).
+- **Pan on DrumSynth Multi (owner)**: fixed to the pan of the drum the track plays, as on drum programs: parameter d * 47 + 45 (`pad_pan`, `out_pad`). A Pan linked by hand there before is kept in the file but not used.
+- **Presets**: `presets/genres.py` (the music), `presets/make.py` (writes Presets/NNN-Folder-Name.xpl; run it after tools/build.py, before package.py). No User folder: the MPC keeps what the user saves in its own User bank (CONFIRMED in the SDK docs and strings of the program; not seen on a device).
+- A factory preset has no target. Its chunk line `F <0|1|2>` (none, drum program, DrumSynth Multi) asks for the default map; `lk_map` makes it for all eight tracks when there is such a target: the one in use if it fits, else the first. `F` stays in the saved chunk until then. Tapping a Q-Link or CLEAR TRACK drops it.
+- `lk_loaded`: a state that comes into an instance older than 3 s is a preset, not a project: target and instance id stay, a saved link may take any target of its kind (`loose`, until the next scan is over). A project still never takes another target instead.
+- One search by itself if a preset wants a target and nothing was ever scanned (same as for a project with a saved target).
+- `mq::dsMap`: Tune, Click, Noise, Sweep by name on drum 1, else their places in kick model Eighty (7, 12, 13, 10); Model 0, Diffuser / Delay / Reverb Send 43 / 42 / 44. Other drums: the same places.
+- DrumSynth links are no longer moved by name after loading: its knob names change with every model, a link could end up on another drum.
+- Tests: `tests/preset_test.cpp`, `tests/unpack_presets.py`, a part in `tests/mpc_mock.cpp` (PRESETS=folder).
+
+### Eight atmospheric themes (2026-12-28), not device-tested
+`skin/themes/soft.py` and class `Soft` in themes.py. Aurora: Borealis, Daybreak. Ethereal: Seraph, Halo. Vaporwave: Plaza, Mirage. Organic: Abyss, Chlorophyll (dark, light). Inter, glass panels, half-transparent buttons, one background per screen; GLASS / QUIET in soft.py must follow layout.conf when a panel moves. The owner asked for them after rejecting the eleven below, which themes.py no longer builds unless named.
+
+### Eleven themes with rendered materials (2026-12-28), not device-tested
+`skin/themes/real.py` (materials, light, props, buttons, knobs) and class `Real` in themes.py; built like the others. Industrial: Foundry, Bunker, Container, Field-Radio. Photoreal: Weave, Circuit, Downpour. Machines: Foxtrot, Eighty-Two, Twelve-Bit, Patchbay (own designs, no real product copied). One background per screen (images/bg_<TAB>.png); the panels are drawn into it, so PANELS / TRAYS / LABELS in real.py must follow layout.conf when a panel moves. The 13 older themes come out unchanged (checked on Nightlight and Walnut).
+
+### Themes for 2.19.0 (2026-12-28), not device-tested
+All 13 themes rebuilt with `skin/themes/themes.py --knob-names`, each with its own trackedit.png in `browser_images/`. themes.py: white text on the red muted T1-T8 is now the default for every theme; a selected and muted T is a pale button with red text in the kinds glow and tube (Afterhours, Glass), because red cannot be read on their lit colour. Nightlight's pictures did not change.
+
+### v2.19.0 (2026-12-28), not device-tested. Skin only
+- PERFORM: lit buttons have black text and the bright colours of 2.13.0 again (owner). `white=True` is now only for the red buttons of muted tracks.
+
+### v2.18.0 (2026-12-28), not device-tested. Skin only
+- PRINT is grey again (owner), still 132 x 78.
+
+### v2.17.0 (2026-12-28), not device-tested. Skin only
+- T1-T8 labels on PERFORM always white. Muted tracks on PROGRAM: red button, white text (selected: white button, red text). PRINT: 132 x 78, green with white text as COMMIT; hidden in SHUFFLE EDIT (pshiftv), whose T1-T8 it would cover.
+
+### v2.16.0 (2026-12-28), not device-tested. Skin only
+- PROGRAM and SETUP: colours and text of 2.13.0 again (bright colours, black text, selected = white). `white=True` now means PERFORM only (buttons 48, 60 or 64 px high, pads): white text; orange undarkened there too. Selected and muted T: red on white.
+
+### v2.15.0 (2026-12-28), not device-tested. Skin only
+- Tabs: PROGRAM, PERFORM, SETUP (the plugin opens on PROGRAM). Pattern buttons 1-8 black text again (as up to 2.13.0). T1-T8 on PROGRAM and PERFORM: red text while the track is muted (layout.conf: each twice, when=muteN:OFF / ON; Theme.segm).
+
+### v2.14.0 (2026-12-28), not device-tested
+- The MPC's SHIFT held + pad: selects the track only, no sound, no recording (pad_note, mt::shiftDown: needs a SCAN since the project was opened, as SHIFT in STEP EDIT does).
+- themes.py: `white=True` (Nightlight): white text on every button; Theme.deep darkens a button's colour to a contrast of 3.6; lit T1-T8 / tabs / pages are violet instead of white; stored patterns darker instead of paler.
+- browser_images/trackedit.png: design 5, style C (Theme.icon, written by build_skin.sh).
+
+### v2.13.0 (2026-12-28), not device-tested. Built on 2.12.0; 2.12.1 was withdrawn by the owner
+- pad_note: while the MPC does not record, a pad also selects its track (owner). Not a clip's notes (Door::from), not in a recording count-in. Hitting the selected track's pad keeps the selected steps.
+
+### v2.12.0 (2026-12-28): works on the test device except arming (owner)
+- After printing a clip: launched while the MPC plays (MpcClipLanes slot 16), our tracks are muted in the block where the scheduler's row for the track (list node +0x58) becomes the clip's; armed while stopped (Fns::mark alone, in a task on the MPC's audio queue: slot 16 would start the MPC).
+- An empty clip counts as an empty slot: deleted (slot 12) and made anew, so its length is right.
+- P_MSG value 302: "All tracks are muted".
+
+### v2.11.1 (2026-12-28): printing works on the test device (owner)
+- 2.11.0 crashed the MPC on every print: it passed std::multiset, and the SDK's compiler has another C++ library than the MPC. mc::Tree makes the MPC's layout by hand. RULE: no std:: type into or out of the MPC; tests that touch its memory are built with the SDK's compiler (tests/mpc.sh).
+
+### v2.11.0 (2026-12-28), not device-tested
+- PRINT on PATTERN EDIT (print.hpp, mpc_clip.h): the pattern as a clip or into the arrangement of the target's track. New parameters print, pr_*; panel PRINT. Tests: print_test.cpp, clip_real.cpp, mpc_mock.cpp.
+- mpc_clip_code.inc comes from tools/gen_clip_code.py (needs the 3.10.1.12 program).
+
+### v2.10.3 (2026-12-27), not device-tested
+- A real start after a count-in is not missed any more: ci::seam() (the false position ends where the loop does), a drop-out of "playing" or missing blocks at the start, a bar number that comes late.
+
+### v2.10.2 (2026-12-27), not device-tested
+- Count-in: ci::look(). The MPC's bar number stands still at the start point during a count-in, so a position outside that bar is one; recording from somewhere in bar 1 waits for bar 2 or the jump. Looked at again in the first 0.15 s and after jumps.
+
+### v2.10.1 (2026-12-27), not device-tested
+- Count-in with the sequence loop on: the MPC wraps its negative position into the loop (unsigned). count_in.h recognizes it; a jump that is no loop end and no next sequence starts step 1 again. Transport events go to the log (Plugin::TEv).
+
+### v2.10.0 (2026-12-27), not device-tested
+- PAN is linked like a lane: LinkState.ln[t][NCC], saved as lane 8 of an L line (older versions skip it); lk_cp, lk_lp; pan_to(). A drum program always wins (owner: fixed).
+- Start (owner: always step 1): run_start. The MPC's ppqPos is built with __aeabi_ul2d from a signed sample position (3.10.1.12, 0x1ffb92c): in a count-in it is negative, so the plugin gets about 1e14. Those blocks are now skipped. A jump within 0.25 s of the start starts again. The log has a line per start.
+- skin/icons/icons.py: suggestions for browser_images/trackedit.png; the owner chooses.
+
+### v2.9.1 (2026-12-27), device: "It's good now" (owner)
+- Owner: with OVERDUB on, pads played into StepRunner-8 were also recorded on armed track 1. Only our own track's armed byte was held. mq::recOthers holds every other armed track that pads can play (audio tracks not) while the pads go to StepRunner-8, and puts them back.
+
+### v2.9.0 (2026-12-27), device: "All good" (owner), but for the above
+- Owner: LINK is called SETUP and is the first tab; the old SETUP screen is gone from PROGRAM: NOTE (trk_num) and RANDOM SETUP are on TRACK EDIT, mode buttons moved right. random_edit now implies track_edit (left side, COPY TRK, colours). Saved mode 5 opens as PATTERN EDIT, also the default. global_edit can only be set in the STEPRUNNER_TEST build (tests of the retired project reader).
+- Lanes can be skipped: lk_c1..8 (tap), lk_arm (read-only outline), lk_next, LinkState.pick / from (not saved). Texts of the message line: at most 23 characters reach the MPC.
+- Skin: every control nothing can open is out of layout.conf (big_*, src_*, cc_*, logo); gen_cell_imgs.py deletes pictures the layout does not use.
+
+### v2.8.0 (2026-12-27), not device-tested
+- LINK: GROUP row (lk_gprev, lk_gnext, lk_group): Bank.group; lk_groups. DrumSynth Multi drum by drum: mq::drumPages (checked against its own Q-Links.json: 403 parameters, 47 a drum; else the plain pages). Target.units / per: pads or drums with pages of their own. mpc_ids.inc is now written whole by tools/gen_ids.py; the first two keygroup pages must stay (signature of saved links).
+
+### v2.7.0 (2026-12-27), not device-tested
+- Owner: no MORE button (those pages follow the Q-Link pages) and no NOTES HERE: the notes go to the target shown (out_follow, out_pick). LinkState.cur is LK_NONE when nothing is shown; a target that goes is never replaced by another one by itself. Parameters lk_out and lk_more stay in the list, unused.
+- Notes set by hand are never overwritten by a new target (out_auto).
+
+### v2.6.0 (2026-12-27); device: "it works" (owner)
+- LINK: MORE (parameter lk_more): pages with every parameter that is on no Q-Link page. Bank.more marks them; tl::addMore (plugins, from the names), mq::addMore (drum programs, keygroups: ids that paramBridge found safe, lists made by tools/gen_more_ids.py). lk_nth: number in front of names that occur more than once.
+
+### v2.5.2 (2026-12-27), not device-tested
+- No on-screen SHIFT on the MPC versions that are known (owner's wish); a hint "SCAN for SHIFT" until a scan has run; the button stays elsewhere. Short press and the file mpc-shift-works are gone.
+
+### v2.5.1 (2026-12-27); device: "everything works now" (owner)
+- The MPC's SHIFT was found on 3.11.0.12 but refused: the first word of its block is a pointer there, not 0. Short press = switches the on-screen SHIFT, for as long as no tap came through with SHIFT held.
+
+### v2.5.0 (2026-12-27); device: recording works (owner), SHIFT not
+- One search by itself after a project with a saved target is loaded (owner's exception to "scan only when tapped"): the scan thread first waits until the process stops growing for 2 s (statm), at most 30 s; SCAN cuts the wait short.
+- REC PADS (P_REC) is read-only now: on while VstTimeInfo has kVstTransportRecording. Read in 3.10.1: JUCE's host sets it from MpcPlayHead, which asks the SequenceRecorder: playing and any record mode, so REC and OVERDUB alike. The two cannot be told apart here.
+- The MPC's own clip: `mq::armFind` / `recHold` (mpc_targets.h). For as long as it records, our track's armed flag reads 0 and auto monitoring reads "on". Offsets come out of the callers of one function, nothing fixed.
+- The MPC's SHIFT: `mt::shift` (mpc_tracks.h), found in a scan through class ShiftMuteController. New parameter shift_b: the on-screen SHIFT shows until a step was tapped with the MPC's SHIFT held (file mpc-shift-works in the plugin folder).
+
+### v2.4.2 (2026-12-27); device: "it's good now" (owner)
+- Notes of a drum program: the first of the two lists is noteForPad (map + 0x14, as saved in the project), the second padForNote. 2.2.0-2.4.1 read the second: right only for DrumSynth:Multi, where both are the same. LINK pages use the real pad of the track's note (`lk_pad`).
+- SCAN runs only when tapped (owner's decision): no looks after loading, no watching of the track list, no retries.
+- Threads: `tl::spawn`. pthread_create refused our attributes on the test device (error 22), so 2.3.0 / 2.4.0 had no scan thread at all; the plain fallback of 2.4.1 inherited the audio worker's real-time priority and held up the MPC. The thread now sets its own scheduling, first thing. The worker for locks was created the same way and may have been missing too.
+- Pads without a scan: our PluginProgram is on the stack of the thread that calls processReplacing (`ownFromStack`), looked at once on the UI thread.
+- The pads' source on the test device is 0x7ffffff4 (log), not 0x7ffffffa: the armed-track filter of 2.4.0 missed it.
+
+### v2.4.1 (2026-12-27): on the test device the scan works, 2.1-2.6 s, but froze the MPC briefly
+- On the test device the scan never finished in 2.4.0 (log: only "up"; the last two loads of 2.3.0 the same). Likely (not proven): the scan thread was created on an MPC AudioWorker, which is pinned to one core, and inherited that; at ordinary priority it got no time there. Now created with an affinity of all cores but the isolated ones (`any_core`).
+- A scan also starts from the UI thread when the audio side does not start it (`lk_kick`). The LINK tab and the log say which step a scan is at (`tl::stage`). Only memory without a file behind it is searched, except for the owner of the track list.
+
+### v2.4.0 (2026-12-27)
+- No MIDI port where mt::exe().ok (`Plugin::midi` false). MIDI-only controls hidden in layout.conf.
+- Pads only for us: mt::Door also stands in front of MidiPlayable (slots 2, 3) of every track. The MPC gives a pad hit to every armed track with the same source id (0x7ffffffa = pads, read in 3.10.1; the ids seen are logged). A pad note for another track waits for that track's next render() and is dropped if the same source hit our own track within 3 ms.
+- Track list: the vector that owns the list is found too and looked at every 0.3 s; a change starts a scan by itself. Track objects outside the list count if the MPC renders them. All addresses in our own memory are kept inverted: a scan could take an older scan's list for the MPC's.
+- The log names every track object (program class, name).
+
+### v2.3.0 (2026-12-27): on the test device: port closes and reopens, pad colours set (3.11.0.12)
+- NOTES HERE is exclusive: send_midi drops everything not for the target; the ALSA client is closed / opened by port_sync (scan thread, or the host's thread after effSetChunk), swapped under the lock.
+- Step Pan with a drum program: `Seq::ext_pan` (the pad's own pan, read from the MPC, stands in for Track::panb), out_pan writes parameter 517 of the pad.
+- REC PADS (`rec_pads`, appended, not saved): Seq::record, rec_skip.
+
+### v2.2.0 (2026-12-27): the owner says "good", no details
+- Pad colours: the MPC's own function (found by its code, hash of 131 instructions, call targets masked) is called once on the UI thread (from effGetParamDisplay). It also makes pad n = note n - 1. Checked by running it out of the real 3.10.1 program (`tests/mpc_pads.cpp`).
+- NOTES HERE (`lk_out`, a switch, appended): `LinkState::out`, `door`, `auton`. Notes go in at the start of the target program's render() (`mt::Door`). Event::trk = 1 + track. Saved as chunk line "O <ref> <8 notes>".
+- Notes: drum programs and DrumSynth:Multi from the program's pad map (two inverse arrays of 128 ints, found in the object), VST plugins from a parameter named Base / First / Root Note, else a table of names.
+- Fixed: a VST plugin's track is found through resvd2 (2.1.0 could take its neighbour in memory).
+
+### v2.1.0 (2026-12-27): on the test device the owner reports "it works" 
+- LINK reaches the MPC's own tracks: `src/mpc_tracks.h` (finds them through RTTI, no addresses), `src/mpc_targets.h` (targets, pages, one worker thread shared by all instances; the audio thread never enters the MPC), `src/mpc_ids.inc` (ids from paramBridge's safe lists, MIT). A link's parameter number is (instrument + 1) * 10000 + id, so always 10000 or more.
+- A lane does not lock before its own value has been read once. While a lane has such a target, all MIDI waits `late_n` blocks (at least 2.5 ms).
+- Pads: the byte that says "drum pads" in our own PluginProgram is set to 1 after loading (looks after 0.7, 3, 8, 20 s). Where it is, is read out of slots 6 and 7 of the program's function table; any difference and nothing is written. Notes 0-7 play T1-T8; all others are ignored (our own output may come back in).
+- Tests: `tests/mpc.sh [copy of the MPC program]` (mock MPC, 32-bit ARM under qemu). The log is in the plugin's folder now.
+
+### v2.0.1 (2026-12-27)
+Nightlight is the shipped skin, knob names in Inter (`skin/build_skin.sh`, THEME=...). Nothing else changed: same parameters, sound and saved format.

@@ -1,0 +1,15 @@
+{
+  "name": "StepRunner-8",
+  "manufacturer": "djokenzi",
+  "version": "2.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "SR-8",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/steprunner-8-arm32.so",
+  "file64": "VST/steprunner-8-arm64.so",
+  "description": "8-track, 64-step sequencer with step conditions, step and CC locks, patterns, states and performance effects. Sends MIDI to other tracks and, new in 2.0, moves the Q-Link parameters of other plugins directly.",
+  "license": "MIT"
+}

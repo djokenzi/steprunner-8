@@ -1,0 +1,638 @@
+sh_btn_shuf_edit_x_770d8ccc_on.png|btn|SHUFFLE EDIT|a|0|132|39|15
+sh_btn_shuf_edit_x_770d8ccc_off.png|btn|SHUFFLE EDIT|grey|0|132|39|15
+sh_btn_shuf1_x_9462dbfe_on.png|seg|T1|1|72
+sh_btn_shuf1_x_9462dbfe_off.png|seg|T1|0|72
+sh_btn_shuf2_x_d1c98123_on.png|seg|T2|1|72
+sh_btn_shuf2_x_d1c98123_off.png|seg|T2|0|72
+sh_btn_shuf3_x_75a19a5f_on.png|seg|T3|1|72
+sh_btn_shuf3_x_75a19a5f_off.png|seg|T3|0|72
+sh_btn_shuf4_x_62316e89_on.png|seg|T4|1|72
+sh_btn_shuf4_x_62316e89_off.png|seg|T4|0|72
+sh_btn_shuf5_x_19f8e128_on.png|seg|T5|1|72
+sh_btn_shuf5_x_19f8e128_off.png|seg|T5|0|72
+sh_btn_shuf6_x_9cf630cc_on.png|seg|T6|1|72
+sh_btn_shuf6_x_9cf630cc_off.png|seg|T6|0|72
+sh_btn_shuf7_x_9db42e78_on.png|seg|T7|1|72
+sh_btn_shuf7_x_9db42e78_off.png|seg|T7|0|72
+sh_btn_shuf8_x_19ea47c3_on.png|seg|T8|1|72
+sh_btn_shuf8_x_19ea47c3_off.png|seg|T8|0|72
+sh_btn_shuf_all_x_0ea2b19e_on.png|seg|ALL|1|72
+sh_btn_shuf_all_x_0ea2b19e_off.png|seg|ALL|0|72
+sh_btn_plen16_x_7881007b_on.png|btn|16|a|0|84|39|15
+sh_btn_len16_x_04b19dd9_off.png|btn|16|grey|0|84|39|15
+sh_btn_plen32_x_378dd1bd_on.png|btn|32|a|0|84|39|15
+sh_btn_len32_x_b71ca493_off.png|btn|32|grey|0|84|39|15
+sh_btn_plen48_x_e7dd34a5_on.png|btn|48|a|0|84|39|15
+sh_btn_len48_x_9b431b83_off.png|btn|48|grey|0|84|39|15
+sh_btn_plen64_x_6a2e2dc4_on.png|btn|64|a|0|84|39|15
+sh_btn_len64_x_d0b10bc6_off.png|btn|64|grey|0|84|39|15
+sh_btn_pat_copy_x_3d97b79e_on.png|btn|COPY PTN|grey|1|111|39|15
+sh_btn_pat_copy_x_3d97b79e_off.png|btn|COPY PTN|grey|0|111|39|15
+sh_btn_pat_paste_x_2c048fbc_on.png|btn|PASTE PTN|grey|1|111|39|15
+sh_btn_pat_paste_x_2c048fbc_off.png|btn|PASTE PTN|grey|0|111|39|15
+sh_btn_shift_left_x_e6c1e4da_on.png|tri|l|1|78|39
+sh_btn_shift_left_x_e6c1e4da_off.png|tri|l|0|78|39
+sh_btn_shift_right_x_afde2ee8_on.png|tri|r|1|78|39
+sh_btn_shift_right_x_afde2ee8_off.png|tri|r|0|78|39
+sh_btn_pat1_x_994f2148_off.png|pat|1|0
+sh_btn_pat1_x_67f1e709_off.png|pat|1|1
+sh_btn_pat1_x_5a665c33_off.png|pat|1|2
+sh_btn_pat1_x_7eb1734b_off.png|pat|1|3
+sh_btn_pat1_x_1d918300_off.png|pat|1|4
+sh_btn_pat2_x_54ce27ba_off.png|pat|2|0
+sh_btn_pat2_x_8b663f2a_off.png|pat|2|1
+sh_btn_pat2_x_5f5c9454_off.png|pat|2|2
+sh_btn_pat2_x_496f4ddc_off.png|pat|2|3
+sh_btn_pat2_x_01c1c78e_off.png|pat|2|4
+sh_btn_pat3_x_7b99fc7d_off.png|pat|3|0
+sh_btn_pat3_x_85d44a04_off.png|pat|3|1
+sh_btn_pat3_x_1dcf5ac7_off.png|pat|3|2
+sh_btn_pat3_x_06e5cb3f_off.png|pat|3|3
+sh_btn_pat3_x_a5692003_off.png|pat|3|4
+sh_btn_pat4_x_8e6c8c9c_off.png|pat|4|0
+sh_btn_pat4_x_b4407b50_off.png|pat|4|1
+sh_btn_pat4_x_503ca922_off.png|pat|4|2
+sh_btn_pat4_x_f8480110_off.png|pat|4|3
+sh_btn_pat4_x_e717aeb9_off.png|pat|4|4
+sh_btn_pat5_x_dc4e4654_off.png|pat|5|0
+sh_btn_pat5_x_03f58de7_off.png|pat|5|1
+sh_btn_pat5_x_e7cd3bc5_off.png|pat|5|2
+sh_btn_pat5_x_7e5a0735_off.png|pat|5|3
+sh_btn_pat5_x_ba672857_off.png|pat|5|4
+sh_btn_pat6_x_01970566_off.png|pat|6|0
+sh_btn_pat6_x_c6e332ca_off.png|pat|6|1
+sh_btn_pat6_x_9f7a88f9_off.png|pat|6|2
+sh_btn_pat6_x_aece96f3_off.png|pat|6|3
+sh_btn_pat6_x_11afcb8b_off.png|pat|6|4
+sh_btn_pat7_x_1b2eef3f_off.png|pat|7|0
+sh_btn_pat7_x_0ff237e7_off.png|pat|7|1
+sh_btn_pat7_x_993a787d_off.png|pat|7|2
+sh_btn_pat7_x_77d32fbf_off.png|pat|7|3
+sh_btn_pat7_x_67b2d427_off.png|pat|7|4
+sh_btn_pat8_x_d2249325_off.png|pat|8|0
+sh_btn_pat8_x_24521711_off.png|pat|8|1
+sh_btn_pat8_x_47f3094c_off.png|pat|8|2
+sh_btn_pat8_x_a4b855e4_off.png|pat|8|3
+sh_btn_pat8_x_6a5953b8_off.png|pat|8|4
+sh_btn_pat_store_x_647642a0_on.png|btn|STORE|g|0|132|39|15
+sh_btn_pat_store_x_647642a0_off.png|btn|STORE|grey|0|132|39|15
+sh_btn_pat_clear_x_ff53aab0_on.png|btn|CLEAR|c|0|132|39|15
+sh_btn_pat_clear_x_ff53aab0_off.png|btn|CLEAR|grey|0|132|39|15
+sh_btn_print_x_20bcda10_on.png|btn|PRINT|grey|1|132|78|15
+sh_btn_print_x_20bcda10_off.png|btn|PRINT|grey|0|132|78|15
+sh_btn_pr_no_x_105c3c1d_on.png|btn|BACK|grey|1|111|39|15
+sh_btn_pr_no_x_105c3c1d_off.png|btn|BACK|grey|0|111|39|15
+sh_btn_pr_clip_x_6fefdf0c_on.png|btn|CLIP|a|1|300|52|15
+sh_btn_pr_clip_x_6fefdf0c_off.png|btn|CLIP|a|0|300|52|15
+sh_btn_pr_arr_x_de09df49_on.png|btn|ARRANGEMENT|a|1|300|52|15
+sh_btn_pr_arr_x_de09df49_off.png|btn|ARRANGEMENT|a|0|300|52|15
+sh_btn_pr_yes_x_8e051f7e_on.png|btn|PRINT ANYWAY|a|1|300|52|15
+sh_btn_pr_yes_x_8e051f7e_off.png|btn|PRINT ANYWAY|a|0|300|52|15
+sh_btn_pr_yes_x_560506ee_on.png|btn|REPLACE THEM|a|1|300|52|15
+sh_btn_pr_yes_x_560506ee_off.png|btn|REPLACE THEM|a|0|300|52|15
+sh_btn_pr_no_x_c2f33900_on.png|btn|CANCEL|grey|1|300|52|15
+sh_btn_pr_no_x_c2f33900_off.png|btn|CANCEL|grey|0|300|52|15
+sh_btn_len16_x_04b19dd9_on.png|btn|16|t|0|84|39|15
+sh_btn_len32_x_b71ca493_on.png|btn|32|t|0|84|39|15
+sh_btn_len48_x_9b431b83_on.png|btn|48|t|0|84|39|15
+sh_btn_len64_x_d0b10bc6_on.png|btn|64|t|0|84|39|15
+sh_btn_trk_vals_x_9b8958c6_on.png|btn|TRACK VALUES|grey|1|120|39|13
+sh_btn_trk_vals_x_9b8958c6_off.png|btn|TRACK VALUES|grey|0|120|39|13
+sh_btn_trk_fwd_x_27d2cf2d_on.png|btn|FWD|t|0|84|39|15
+sh_btn_trk_fwd_x_27d2cf2d_off.png|btn|FWD|grey|0|84|39|15
+sh_btn_trk_bwd_x_7c7c266f_on.png|btn|BWD|t|0|84|39|15
+sh_btn_trk_bwd_x_7c7c266f_off.png|btn|BWD|grey|0|84|39|15
+sh_btn_trk_both_x_366f08c3_on.png|btn|FBWD|t|0|84|39|15
+sh_btn_trk_both_x_366f08c3_off.png|btn|FBWD|grey|0|84|39|15
+sh_btn_trk_bfwd_x_885a4bcd_on.png|btn|BFWD|t|0|84|39|15
+sh_btn_trk_bfwd_x_885a4bcd_off.png|btn|BFWD|grey|0|84|39|15
+sh_btn_trk_back_x_0c1d629e_on.png|btn|BACK|grey|1|120|39|15
+sh_btn_trk_back_x_0c1d629e_off.png|btn|BACK|grey|0|120|39|15
+sh_btn_eu_enable_x_e0420158_on.png|btn|ENABLE A|g|0|132|39|15
+sh_btn_eu_enable_x_e0420158_off.png|btn|ENABLE A|grey|0|132|39|15
+sh_btn_eu_rnd_x_c266d3a6_on.png|btn|RANDOM A|grey|1|132|39|15
+sh_btn_eu_rnd_x_c266d3a6_off.png|btn|RANDOM A|grey|0|132|39|15
+sh_btn_eu_commit_x_1d8797a6_on.png|btn|COMMIT|g|0|118|39|15
+sh_btn_eu_commit_x_1d8797a6_off.png|btn|COMMIT|grey|0|118|39|15
+sh_btn_eu_ena2_x_a1511c85_on.png|btn|ENABLE B|g|0|132|39|15
+sh_btn_eu_ena2_x_a1511c85_off.png|btn|ENABLE B|grey|0|132|39|15
+sh_btn_eu_rnd2_x_4318fb5c_on.png|btn|RANDOM B|grey|1|132|39|15
+sh_btn_eu_rnd2_x_4318fb5c_off.png|btn|RANDOM B|grey|0|132|39|15
+sh_btn_eu_opxor_x_6e6387b4_on.png|btn|XOR|u|0|74|32|15
+sh_btn_eu_opxor_x_6e6387b4_off.png|btn|XOR|grey|0|74|32|15
+sh_btn_eu_opxor_x_ee055534_on.png|btn|XOR|dimu|0|74|32|15
+sh_btn_eu_opxor_x_ee055534_off.png|btn|XOR|dimgrey|0|74|32|15
+sh_btn_eu_opor_x_28b03bef_on.png|btn|OR|u|0|74|32|15
+sh_btn_eu_opor_x_28b03bef_off.png|btn|OR|grey|0|74|32|15
+sh_btn_eu_opor_x_3be26857_on.png|btn|OR|dimu|0|74|32|15
+sh_btn_eu_opor_x_3be26857_off.png|btn|OR|dimgrey|0|74|32|15
+sh_btn_eu_opand_x_38d5e05e_on.png|btn|AND|u|0|74|32|15
+sh_btn_eu_opand_x_38d5e05e_off.png|btn|AND|grey|0|74|32|15
+sh_btn_eu_opand_x_fac2352b_on.png|btn|AND|dimu|0|74|32|15
+sh_btn_eu_opand_x_fac2352b_off.png|btn|AND|dimgrey|0|74|32|15
+sh_btn_eu_opsub_x_3a4cfc66_on.png|btn|SUB|u|0|74|32|15
+sh_btn_eu_opsub_x_3a4cfc66_off.png|btn|SUB|grey|0|74|32|15
+sh_btn_eu_opsub_x_1240efd4_on.png|btn|SUB|dimu|0|74|32|15
+sh_btn_eu_opsub_x_1240efd4_off.png|btn|SUB|dimgrey|0|74|32|15
+sh_btn_tm_left_x_7b491348_on.png|tri|l|1|80|33
+sh_btn_tm_left_x_7b491348_off.png|tri|l|0|80|33
+sh_btn_tm_right_x_00ff6352_on.png|tri|r|1|80|33
+sh_btn_tm_right_x_00ff6352_off.png|tri|r|0|80|33
+sh_btn_rnd_timing_x_2d423a6c_on.png|btn|RND TIMING|e|1|200|39|15
+sh_btn_rnd_timing_x_2d423a6c_off.png|btn|RND TIMING|e|0|200|39|15
+sh_btn_rnd_ratch_x_fbbc0b6a_on.png|btn|RND RATCHETS|e|1|200|39|15
+sh_btn_rnd_ratch_x_fbbc0b6a_off.png|btn|RND RATCHETS|e|0|200|39|15
+sh_btn_clr_timing_x_ed603850_on.png|btn|CLR TIMING|grey|1|200|39|15
+sh_btn_clr_timing_x_ed603850_off.png|btn|CLR TIMING|grey|0|200|39|15
+sh_btn_clr_ratch_x_85677f3c_on.png|btn|CLR RATCHETS|grey|1|200|39|15
+sh_btn_clr_ratch_x_85677f3c_off.png|btn|CLR RATCHETS|grey|0|200|39|15
+sh_btn_rnd_trig_x_a72eec19_on.png|btn|RND PTN|a|1|132|39|15
+sh_btn_rnd_trig_x_a72eec19_off.png|btn|RND PTN|a|0|132|39|15
+sh_btn_rnd_trig_x_3b409805_off.png|btn|RND STEPS|dimgrey|0|132|39|15
+sh_btn_rnd_trig_x_a13fe29f_on.png|btn|RND STEPS|t|1|132|39|15
+sh_btn_rnd_trig_x_a13fe29f_off.png|btn|RND STEPS|t|0|132|39|15
+sh_btn_rnd_vel_x_02caddb1_on.png|btn|RND VEL|a|1|132|39|15
+sh_btn_rnd_vel_x_02caddb1_off.png|btn|RND VEL|a|0|132|39|15
+sh_btn_rnd_vel_x_f0446550_on.png|btn|RND VEL|e|1|132|39|15
+sh_btn_rnd_vel_x_f0446550_off.png|btn|RND VEL|e|0|132|39|15
+sh_btn_rnd_vel_x_bd3f31e8_on.png|btn|RND VEL|t|1|132|39|15
+sh_btn_rnd_vel_x_bd3f31e8_off.png|btn|RND VEL|t|0|132|39|15
+sh_btn_rnd_vel_x_06629224_on.png|btn|CLR VEL|c|1|132|39|15
+sh_btn_rnd_vel_x_06629224_off.png|btn|CLR VEL|c|0|132|39|15
+sh_btn_rnd_len_x_c041115d_on.png|btn|RND LEN|a|1|132|39|15
+sh_btn_rnd_len_x_c041115d_off.png|btn|RND LEN|a|0|132|39|15
+sh_btn_rnd_len_x_992e9dec_on.png|btn|RND LEN|e|1|132|39|15
+sh_btn_rnd_len_x_992e9dec_off.png|btn|RND LEN|e|0|132|39|15
+sh_btn_rnd_len_x_7cbea303_on.png|btn|RND LEN|t|1|132|39|15
+sh_btn_rnd_len_x_7cbea303_off.png|btn|RND LEN|t|0|132|39|15
+sh_btn_rnd_len_x_162298d0_on.png|btn|CLR LEN|c|1|132|39|15
+sh_btn_rnd_len_x_162298d0_off.png|btn|CLR LEN|c|0|132|39|15
+sh_btn_rnd_pan_x_8a91e9ab_on.png|btn|RND PAN|a|1|132|39|15
+sh_btn_rnd_pan_x_8a91e9ab_off.png|btn|RND PAN|a|0|132|39|15
+sh_btn_rnd_pan_x_ed9ab0cb_on.png|btn|RND PAN|e|1|132|39|15
+sh_btn_rnd_pan_x_ed9ab0cb_off.png|btn|RND PAN|e|0|132|39|15
+sh_btn_rnd_pan_x_34c93e1f_on.png|btn|RND PAN|t|1|132|39|15
+sh_btn_rnd_pan_x_34c93e1f_off.png|btn|RND PAN|t|0|132|39|15
+sh_btn_rnd_pan_x_c9bc0b49_on.png|btn|CLR PAN|c|1|132|39|15
+sh_btn_rnd_pan_x_c9bc0b49_off.png|btn|CLR PAN|c|0|132|39|15
+sh_btn_rnd_cc1_x_06a257c2_on.png|btn|RND CC 1|a|1|132|39|15
+sh_btn_rnd_cc1_x_06a257c2_off.png|btn|RND CC 1|a|0|132|39|15
+sh_btn_rnd_cc1_x_af1127e6_on.png|btn|RND CC 1|e|1|132|39|15
+sh_btn_rnd_cc1_x_af1127e6_off.png|btn|RND CC 1|e|0|132|39|15
+sh_btn_rnd_cc1_x_bb049473_on.png|btn|RND CC 1|t|1|132|39|15
+sh_btn_rnd_cc1_x_bb049473_off.png|btn|RND CC 1|t|0|132|39|15
+sh_btn_rnd_cc1_x_2b7f4423_on.png|btn|CLR CC 1|c|1|132|39|15
+sh_btn_rnd_cc1_x_2b7f4423_off.png|btn|CLR CC 1|c|0|132|39|15
+sh_btn_rnd_cc2_x_e89716bf_on.png|btn|RND CC 2|a|1|132|39|15
+sh_btn_rnd_cc2_x_e89716bf_off.png|btn|RND CC 2|a|0|132|39|15
+sh_btn_rnd_cc2_x_904ce280_on.png|btn|RND CC 2|e|1|132|39|15
+sh_btn_rnd_cc2_x_904ce280_off.png|btn|RND CC 2|e|0|132|39|15
+sh_btn_rnd_cc2_x_fa2d423a_on.png|btn|RND CC 2|t|1|132|39|15
+sh_btn_rnd_cc2_x_fa2d423a_off.png|btn|RND CC 2|t|0|132|39|15
+sh_btn_rnd_cc2_x_c87a350d_on.png|btn|CLR CC 2|c|1|132|39|15
+sh_btn_rnd_cc2_x_c87a350d_off.png|btn|CLR CC 2|c|0|132|39|15
+sh_btn_rnd_cc3_x_36b91657_on.png|btn|RND CC 3|a|1|132|39|15
+sh_btn_rnd_cc3_x_36b91657_off.png|btn|RND CC 3|a|0|132|39|15
+sh_btn_rnd_cc3_x_e8caf5f3_on.png|btn|RND CC 3|e|1|132|39|15
+sh_btn_rnd_cc3_x_e8caf5f3_off.png|btn|RND CC 3|e|0|132|39|15
+sh_btn_rnd_cc3_x_f2af2f31_on.png|btn|RND CC 3|t|1|132|39|15
+sh_btn_rnd_cc3_x_f2af2f31_off.png|btn|RND CC 3|t|0|132|39|15
+sh_btn_rnd_cc3_x_624cdb5e_on.png|btn|CLR CC 3|c|1|132|39|15
+sh_btn_rnd_cc3_x_624cdb5e_off.png|btn|CLR CC 3|c|0|132|39|15
+sh_btn_rnd_cc4_x_dc1844fe_on.png|btn|RND CC 4|a|1|132|39|15
+sh_btn_rnd_cc4_x_dc1844fe_off.png|btn|RND CC 4|a|0|132|39|15
+sh_btn_rnd_cc4_x_5230e9fc_on.png|btn|RND CC 4|e|1|132|39|15
+sh_btn_rnd_cc4_x_5230e9fc_off.png|btn|RND CC 4|e|0|132|39|15
+sh_btn_rnd_cc4_x_f7af86bd_on.png|btn|RND CC 4|t|1|132|39|15
+sh_btn_rnd_cc4_x_f7af86bd_off.png|btn|RND CC 4|t|0|132|39|15
+sh_btn_rnd_cc4_x_65897133_on.png|btn|CLR CC 4|c|1|132|39|15
+sh_btn_rnd_cc4_x_65897133_off.png|btn|CLR CC 4|c|0|132|39|15
+sh_btn_rnd_cc5_x_14b2f71c_on.png|btn|RND CC 5|a|1|132|39|15
+sh_btn_rnd_cc5_x_14b2f71c_off.png|btn|RND CC 5|a|0|132|39|15
+sh_btn_rnd_cc5_x_a6d4d874_on.png|btn|RND CC 5|e|1|132|39|15
+sh_btn_rnd_cc5_x_a6d4d874_off.png|btn|RND CC 5|e|0|132|39|15
+sh_btn_rnd_cc5_x_9d98547c_on.png|btn|RND CC 5|t|1|132|39|15
+sh_btn_rnd_cc5_x_9d98547c_off.png|btn|RND CC 5|t|0|132|39|15
+sh_btn_rnd_cc5_x_2e9576c7_on.png|btn|CLR CC 5|c|1|132|39|15
+sh_btn_rnd_cc5_x_2e9576c7_off.png|btn|CLR CC 5|c|0|132|39|15
+sh_btn_rnd_cond_x_4eed2991_on.png|btn|RND COND|t|1|132|39|15
+sh_btn_rnd_cond_x_4eed2991_off.png|btn|RND COND|t|0|132|39|15
+sh_btn_rnd_cond_x_6c9a6d9d_on.png|btn|RND COND|a|1|132|39|15
+sh_btn_rnd_cond_x_6c9a6d9d_off.png|btn|RND COND|a|0|132|39|15
+sh_btn_rnd_cond_x_1d9a67f7_on.png|btn|RND COND|e|1|132|39|15
+sh_btn_rnd_cond_x_1d9a67f7_off.png|btn|RND COND|e|0|132|39|15
+sh_btn_rnd_cond_x_10d10941_on.png|btn|CLR COND|c|1|132|39|15
+sh_btn_rnd_cond_x_10d10941_off.png|btn|CLR COND|c|0|132|39|15
+sh_btn_rnd_timing_x_981f3e4f_on.png|btn|RND TIMING|t|1|132|39|15
+sh_btn_rnd_timing_x_981f3e4f_off.png|btn|RND TIMING|t|0|132|39|15
+sh_btn_rnd_timing_x_c4183a9a_on.png|btn|RND TIMING|a|1|132|39|15
+sh_btn_rnd_timing_x_c4183a9a_off.png|btn|RND TIMING|a|0|132|39|15
+sh_btn_rnd_timing_x_8e6923f6_on.png|btn|RND TIMING|e|1|132|39|15
+sh_btn_rnd_timing_x_8e6923f6_off.png|btn|RND TIMING|e|0|132|39|15
+sh_btn_rnd_timing_x_d88eca60_on.png|btn|CLR TIMING|c|1|132|39|15
+sh_btn_rnd_timing_x_d88eca60_off.png|btn|CLR TIMING|c|0|132|39|15
+sh_btn_rnd_ratch_x_e05424f2_on.png|btn|RND RATCHETS|t|1|132|39|15
+sh_btn_rnd_ratch_x_e05424f2_off.png|btn|RND RATCHETS|t|0|132|39|15
+sh_btn_rnd_ratch_x_d0a63f6a_on.png|btn|RND RATCHETS|a|1|132|39|15
+sh_btn_rnd_ratch_x_d0a63f6a_off.png|btn|RND RATCHETS|a|0|132|39|15
+sh_btn_rnd_ratch_x_ed2d79e9_on.png|btn|RND RATCHETS|e|1|132|39|15
+sh_btn_rnd_ratch_x_ed2d79e9_off.png|btn|RND RATCHETS|e|0|132|39|15
+sh_btn_rnd_ratch_x_e9e4ee56_on.png|btn|CLR RATCHETS|c|1|132|39|15
+sh_btn_rnd_ratch_x_e9e4ee56_off.png|btn|CLR RATCHETS|c|0|132|39|15
+sh_btn_rnd_cc6_x_2b0e7cd8_on.png|btn|RND CC 6|a|1|132|39|15
+sh_btn_rnd_cc6_x_2b0e7cd8_off.png|btn|RND CC 6|a|0|132|39|15
+sh_btn_rnd_cc6_x_7eb2da3c_on.png|btn|RND CC 6|e|1|132|39|15
+sh_btn_rnd_cc6_x_7eb2da3c_off.png|btn|RND CC 6|e|0|132|39|15
+sh_btn_rnd_cc6_x_4d2c8396_on.png|btn|RND CC 6|t|1|132|39|15
+sh_btn_rnd_cc6_x_4d2c8396_off.png|btn|RND CC 6|t|0|132|39|15
+sh_btn_rnd_cc6_x_ff546fe8_on.png|btn|CLR CC 6|c|1|132|39|15
+sh_btn_rnd_cc6_x_ff546fe8_off.png|btn|CLR CC 6|c|0|132|39|15
+sh_btn_rnd_cc7_x_c306a8a0_on.png|btn|RND CC 7|a|1|132|39|15
+sh_btn_rnd_cc7_x_c306a8a0_off.png|btn|RND CC 7|a|0|132|39|15
+sh_btn_rnd_cc7_x_d2a07b16_on.png|btn|RND CC 7|e|1|132|39|15
+sh_btn_rnd_cc7_x_d2a07b16_off.png|btn|RND CC 7|e|0|132|39|15
+sh_btn_rnd_cc7_x_579be534_on.png|btn|RND CC 7|t|1|132|39|15
+sh_btn_rnd_cc7_x_579be534_off.png|btn|RND CC 7|t|0|132|39|15
+sh_btn_rnd_cc7_x_bc968e3b_on.png|btn|CLR CC 7|c|1|132|39|15
+sh_btn_rnd_cc7_x_bc968e3b_off.png|btn|CLR CC 7|c|0|132|39|15
+sh_btn_rnd_cc8_x_c1ef9fb6_on.png|btn|RND CC 8|a|1|132|39|15
+sh_btn_rnd_cc8_x_c1ef9fb6_off.png|btn|RND CC 8|a|0|132|39|15
+sh_btn_rnd_cc8_x_72a973c2_on.png|btn|RND CC 8|e|1|132|39|15
+sh_btn_rnd_cc8_x_72a973c2_off.png|btn|RND CC 8|e|0|132|39|15
+sh_btn_rnd_cc8_x_b940cf5c_on.png|btn|RND CC 8|t|1|132|39|15
+sh_btn_rnd_cc8_x_b940cf5c_off.png|btn|RND CC 8|t|0|132|39|15
+sh_btn_rnd_cc8_x_4e20a33a_on.png|btn|CLR CC 8|c|1|132|39|15
+sh_btn_rnd_cc8_x_4e20a33a_off.png|btn|CLR CC 8|c|0|132|39|15
+sh_btn_clr_mode_x_303af39d_on.png|btn|CLR LOCKS|c|0|132|39|15
+sh_btn_clr_mode_x_303af39d_off.png|btn|CLR LOCKS|grey|0|132|39|15
+sh_btn_clr_trk_x_aa634346_on.png|btn|CLR STEPS|grey|1|132|39|15
+sh_btn_clr_trk_x_aa634346_off.png|btn|CLR STEPS|grey|0|132|39|15
+sh_btn_random_edit_x_64931ee8_on.png|btn|RANDOM SETUP|t|0|132|39|14
+sh_btn_random_edit_x_64931ee8_off.png|btn|RANDOM SETUP|grey|0|132|39|14
+sh_btn_trk1_x_2d3d63d9_on.png|segm|T1|1|72
+sh_btn_trk1_x_2d3d63d9_off.png|segm|T1|0|72
+sh_btn_trk2_x_d61f79f3_on.png|segm|T2|1|72
+sh_btn_trk2_x_d61f79f3_off.png|segm|T2|0|72
+sh_btn_trk3_x_2eaf44f4_on.png|segm|T3|1|72
+sh_btn_trk3_x_2eaf44f4_off.png|segm|T3|0|72
+sh_btn_trk4_x_0c444dd8_on.png|segm|T4|1|72
+sh_btn_trk4_x_0c444dd8_off.png|segm|T4|0|72
+sh_btn_trk5_x_2147a021_on.png|segm|T5|1|72
+sh_btn_trk5_x_2147a021_off.png|segm|T5|0|72
+sh_btn_trk6_x_59e8a8d1_on.png|segm|T6|1|72
+sh_btn_trk6_x_59e8a8d1_off.png|segm|T6|0|72
+sh_btn_trk7_x_a586c620_on.png|segm|T7|1|72
+sh_btn_trk7_x_a586c620_off.png|segm|T7|0|72
+sh_btn_trk8_x_ccbca001_on.png|segm|T8|1|72
+sh_btn_trk8_x_ccbca001_off.png|segm|T8|0|72
+sh_btn_shift_x_74993266_on.png|shiftbtn|1
+sh_btn_shift_x_74993266_off.png|shiftbtn|0
+sh_btn_copy_x_a9289390_on.png|seg|COPY PAGE|1|90
+sh_btn_copy_x_a9289390_off.png|seg|COPY PAGE|0|90
+sh_btn_copy_x_509d4d7a_on.png|seg|COPY STEP|1|90
+sh_btn_copy_x_509d4d7a_off.png|seg|COPY STEP|0|90
+sh_btn_copy_x_ae1cf697_on.png|seg|COPY TRK|1|90
+sh_btn_copy_x_ae1cf697_off.png|seg|COPY TRK|0|90
+sh_btn_paste_x_20e5c3f3_on.png|seg|PASTE PAGE|1|90
+sh_btn_paste_x_20e5c3f3_off.png|seg|PASTE PAGE|0|90
+sh_btn_paste_x_8f269d8e_on.png|seg|PASTE STEP|1|90
+sh_btn_paste_x_8f269d8e_off.png|seg|PASTE STEP|0|90
+sh_btn_paste_x_a1dc5045_on.png|seg|PASTE TRK|1|90
+sh_btn_paste_x_a1dc5045_off.png|seg|PASTE TRK|0|90
+sh_btn_undo_x_7a2f6733_on.png|seg|UNDO|1|90
+sh_btn_undo_x_7a2f6733_off.png|seg|UNDO|0|90
+sh_btn_redo_x_2c71c0a9_on.png|seg|REDO|1|90
+sh_btn_redo_x_2c71c0a9_off.png|seg|REDO|0|90
+sh_btn_pg1_x_eda3bdf9_off.png|hit|90|44
+sh_btn_nav_left_x_0fb16c95_on.png|nav|l|1|72|44
+sh_btn_nav_left_x_0fb16c95_off.png|nav|l|0|72|44
+sh_btn_nav_left_x_987f2313_off.png|nav|l|2|72|44
+sh_btn_nav_right_x_721c22f5_on.png|nav|r|1|72|44
+sh_btn_nav_right_x_721c22f5_off.png|nav|r|0|72|44
+sh_btn_nav_right_x_d86f7899_off.png|nav|r|2|72|44
+sh_btn_euclid_edit_x_2e1de473_on.png|seg|EUCLIDIAN|1|144
+sh_btn_euclid_edit_x_2e1de473_off.png|seg|EUCLIDIAN|0|144
+sh_btn_timing_edit_x_588c5f8f_on.png|seg|TIMING|1|144
+sh_btn_timing_edit_x_588c5f8f_off.png|seg|TIMING|0|144
+sh_btn_pattern_edit_x_7cc2efc6_on.png|seg|PATTERN EDIT|1|144
+sh_btn_pattern_edit_x_7cc2efc6_off.png|seg|PATTERN EDIT|0|144
+sh_btn_step_edit_x_80d5aa09_on.png|seg|STEP EDIT|1|144
+sh_btn_step_edit_x_80d5aa09_off.png|seg|STEP EDIT|0|144
+sh_btn_track_edit_x_61b304db_on.png|seg|TRACK EDIT|1|144
+sh_btn_track_edit_x_61b304db_off.png|seg|TRACK EDIT|0|144
+sh_btn_step0_x_245d560c_off.png|hit|68|84
+sh_btn_st_cond__open_x_4644e086_off.png|hit|1280|628
+sh_btn_pf_ctrl_x_2b53f7cf_on.png|btn|PERFORM ALL|a|0|190|64|15
+sh_btn_pf_ctrl_x_2b53f7cf_off.png|btn|PERFORM ALL|grey|0|190|64|15
+sh_btn_pf_commit_x_6445c233_on.png|btn|COMMIT|g|1|190|64|15
+sh_btn_pf_commit_x_6445c233_off.png|btn|COMMIT|g|0|190|64|15
+sh_btn_pst1_x_c441582a_on.png|btn|STATE 1|a|0|140|60|15
+sh_btn_pst1_x_c441582a_off.png|btn|STATE 1|grey|0|140|60|15
+sh_btn_pst2_x_14b2445a_on.png|btn|STATE 2|a|0|140|60|15
+sh_btn_pst2_x_14b2445a_off.png|btn|STATE 2|grey|0|140|60|15
+sh_btn_pst3_x_08aa97e8_on.png|btn|STATE 3|a|0|140|60|15
+sh_btn_pst3_x_08aa97e8_off.png|btn|STATE 3|grey|0|140|60|15
+sh_btn_pst4_x_c4c014fc_on.png|btn|STATE 4|a|0|140|60|15
+sh_btn_pst4_x_c4c014fc_off.png|btn|STATE 4|grey|0|140|60|15
+sh_btn_pst5_x_6c3e1396_on.png|btn|STATE 5|a|0|140|60|15
+sh_btn_pst5_x_6c3e1396_off.png|btn|STATE 5|grey|0|140|60|15
+sh_btn_pst6_x_f13b17fa_on.png|btn|STATE 6|a|0|140|60|15
+sh_btn_pst6_x_f13b17fa_off.png|btn|STATE 6|grey|0|140|60|15
+sh_btn_pst7_x_2705bd24_on.png|btn|STATE 7|a|0|140|60|15
+sh_btn_pst7_x_2705bd24_off.png|btn|STATE 7|grey|0|140|60|15
+sh_btn_pst8_x_190ee525_on.png|btn|STATE 8|a|0|140|60|15
+sh_btn_pst8_x_190ee525_off.png|btn|STATE 8|grey|0|140|60|15
+sh_btn_pclear_x_d60bb3db_on.png|btn|CLEAR STATE|c|0|140|48|15
+sh_btn_pclear_x_d60bb3db_off.png|btn|CLEAR STATE|grey|0|140|48|15
+sh_btn_pf_stopcc_x_dfbb13f5_on.png|pad|STOP CC|t|1|22
+sh_btn_pf_stopcc_x_dfbb13f5_off.png|pad|STOP CC|t|0|22
+sh_btn_pf_echo_x_0bdb7202_on.png|pad|ECHO|t|1|22
+sh_btn_pf_echo_x_0bdb7202_off.png|pad|ECHO|t|0|22
+sh_btn_pf_ghost_x_0f3e0c12_on.png|pad|GHOST|t|1|22
+sh_btn_pf_ghost_x_0f3e0c12_off.png|pad|GHOST|t|0|22
+sh_btn_pf_fade_x_bcaf9648_on.png|pad|FADE\nOUT|t|1|19
+sh_btn_pf_fade_x_bcaf9648_off.png|pad|FADE\nOUT|t|0|19
+sh_btn_pfx5_x_d780a37a_on.png|pad|RANDOM\nSTEP|t|1|19
+sh_btn_pfx5_x_d780a37a_off.png|pad|RANDOM\nSTEP|t|0|19
+sh_btn_pf_afill_x_e2d0bb53_on.png|pad|AUTO\nFILL|t|1|19
+sh_btn_pf_afill_x_e2d0bb53_off.png|pad|AUTO\nFILL|t|0|19
+sh_btn_pfx4_x_6bd9cc60_on.png|pad|NO\nLOCKS|t|1|19
+sh_btn_pfx4_x_6bd9cc60_off.png|pad|NO\nLOCKS|t|0|19
+sh_btn_pfx8_x_a9e02298_on.png|pad|FILL|t|1|22
+sh_btn_pfx8_x_a9e02298_off.png|pad|FILL|t|0|22
+sh_btn_pfy1_x_c1d323c5_on.png|pad|LOOP 8|t|1|22
+sh_btn_pfy1_x_c1d323c5_off.png|pad|LOOP 8|t|0|22
+sh_btn_pfx1_x_62fc9703_on.png|pad|LOOP 4|t|1|22
+sh_btn_pfx1_x_62fc9703_off.png|pad|LOOP 4|t|0|22
+sh_btn_pfx2_x_34bbe898_on.png|pad|LOOP 2|t|1|22
+sh_btn_pfx2_x_34bbe898_off.png|pad|LOOP 2|t|0|22
+sh_btn_pfx3_x_9cdd2252_on.png|pad|LOOP 1|t|1|22
+sh_btn_pfx3_x_9cdd2252_off.png|pad|LOOP 1|t|0|22
+sh_btn_pf_build_x_d2aa5f62_on.png|pad|BUILD|t|1|22
+sh_btn_pf_build_x_d2aa5f62_off.png|pad|BUILD|t|0|22
+sh_btn_pfy5_x_f2f89d6c_on.png|pad|ROLL|t|1|22
+sh_btn_pfy5_x_f2f89d6c_off.png|pad|ROLL|t|0|22
+sh_btn_pfx6_x_df8cc30f_on.png|pad|INVERT\nMUTE|t|1|19
+sh_btn_pfx6_x_df8cc30f_off.png|pad|INVERT\nMUTE|t|0|19
+sh_btn_pfx7_x_b5f2bc3d_on.png|pad|MUTE\nALL|t|1|19
+sh_btn_pfx7_x_b5f2bc3d_off.png|pad|MUTE\nALL|t|0|19
+sh_btn_pfx7_x_2c25ec13_on.png|pad|UNMUTE\nALL|t|1|19
+sh_btn_pfx7_x_2c25ec13_off.png|pad|UNMUTE\nALL|t|0|19
+sh_btn_mute1_x_f19e75b1_on.png|pad|MUTE|c|1|22
+sh_btn_mute1_x_f19e75b1_off.png|pad|MUTE|c|0|22
+sh_btn_lk_gprev_x_0fb16c95_on.png|nav|l|1|72|42
+sh_btn_lk_gprev_x_0fb16c95_off.png|nav|l|0|72|42
+sh_btn_lk_gnext_x_721c22f5_on.png|nav|r|1|72|42
+sh_btn_lk_gnext_x_721c22f5_off.png|nav|r|0|72|42
+sh_btn_lk_q10_x_4ba8091e_off.png|hit|172|72
+sh_btn_lk_c1_x_a9451e50_off.png|hit|440|46
+sh_btn_lk_scan_x_44c9d2b9_on.png|btn|SCAN|g|1|140|44|15
+sh_btn_lk_scan_x_44c9d2b9_off.png|btn|SCAN|g|0|140|44|15
+sh_btn_lk_test_x_51b45ce9_on.png|btn|TEST|grey|1|140|44|15
+sh_btn_lk_test_x_51b45ce9_off.png|btn|TEST|grey|0|140|44|15
+sh_btn_lk_clear_x_33d78703_on.png|btn|CLEAR TRACK|grey|1|140|44|15
+sh_btn_lk_clear_x_33d78703_off.png|btn|CLEAR TRACK|grey|0|140|44|15
+sh_btn_lk_all_x_1437489b_on.png|btn|COPY TO ALL|grey|1|140|44|15
+sh_btn_lk_all_x_1437489b_off.png|btn|COPY TO ALL|grey|0|140|44|15
+sh_mode_0_0.png|layer|712|66|T,4,20,20,700,1.2,0,a,PATTERN EDIT|T,708,50,15,600,0.6,2,ink,PATTERN LENGTH
+sh_mode_0_1.png|layer|146|114|T,4,20,20,700,1.2,0,e,STEP LOCKS|R,4,70,130,40|V,113,90|T,4,55,15,600,1.2,0,dim,CONDITION
+sh_mode_0_2.png|layer|712|289|T,4,20,20,700,1.2,0,t,TRACK EDIT|T,708,50,15,600,0.6,2,ink,TRACK LENGTH|T,277,273.5,15,600,1.2,1,dim,SPEED|T,348,141,15,600,0.6,2,ink,DIRECTION|T,532,200,15,600,0.6,2,ink,SHIFT
+sh_mode_0_3.png|layer|173|40|T,4,20,20,700,1.2,0,t,TRACK VALUES
+sh_mode_0_4.png|layer|282|40|T,4,20,20,700,1.2,0,t,RANDOM SETUP TRACK 1
+sh_mode_0_5.png|layer|282|40|T,4,20,20,700,1.2,0,t,RANDOM SETUP TRACK 2
+sh_mode_0_6.png|layer|282|40|T,4,20,20,700,1.2,0,t,RANDOM SETUP TRACK 3
+sh_mode_0_7.png|layer|282|40|T,4,20,20,700,1.2,0,t,RANDOM SETUP TRACK 4
+sh_mode_0_8.png|layer|282|40|T,4,20,20,700,1.2,0,t,RANDOM SETUP TRACK 5
+sh_mode_0_9.png|layer|282|40|T,4,20,20,700,1.2,0,t,RANDOM SETUP TRACK 6
+sh_mode_0_10.png|layer|282|40|T,4,20,20,700,1.2,0,t,RANDOM SETUP TRACK 7
+sh_mode_0_11.png|layer|282|40|T,4,20,20,700,1.2,0,t,RANDOM SETUP TRACK 8
+sh_mode_0_14.png|layer|59|32|T,55,16,15,600,0.6,2,ink,SHIFT
+sh_mode_0_55.png|layer|696|331|T,4,20,20,700,1.2,0,a,PRINT PATTERN|T,4,74,15,600,0.6,0,ink,TO TRACK|R,196,57,400,34|T,4,112,15,600,0.6,0,ink,PATTERN|R,196,95,400,34|T,4,150,15,600,0.6,0,ink,MPC SEQUENCE|R,196,133,400,34|R,20,293,672,34
+sh_mode_0_57.png|layer|923|52|T,529,19.85,15,600,0.6,1,a,The pattern is longer than the MPC sequence: only its first part will be printed.|T,529,43.85,15,600,0.6,1,ink,To print all of it ; make the MPC sequence longer first.
+sh_mode_0_58.png|layer|800|52|T,406,19.85,15,600,0.6,1,a,The pattern is longer than 16 bars ; the most a clip gets here.|T,406,43.85,15,600,0.6,1,ink,Only its first 16 bars will be printed.
+sh_mode_0_59.png|layer|747|52|T,373,19.85,15,600,0.6,1,a,This track already has notes or automation in these bars.|T,373,43.85,15,600,0.6,1,ink,They will be replaced. UNDO on the MPC brings them back.
+sh_mode_0_60.png|layer|418|40|T,4,20,20,700,1.2,0,a,RANDOM PATTERN / CLEAR PATTERN
+sh_mode_0_61.png|layer|363|40|T,4,20,20,700,1.2,0,e,RANDOM STEPS / CLEAR STEPS
+sh_mode_0_62.png|layer|241|40|T,4,20,20,700,1.2,0,e,TIMING / RATCHETS
+sh_mode_0_63.png|layer|363|40|T,4,20,20,700,1.2,0,t,RANDOM TRACK / CLEAR TRACK
+sh_mode_0_64.png|layer|200|40|T,4,20,20,700,1.2,0,u,EUCLIDIAN MODE
+sh_mode_0_65.png|layer|118|32|T,114,16,15,600,0.6,2,ink,GENERATOR A
+sh_mode_0_66.png|layer|118|32|T,114,16,15,600,0.6,2,ink,GENERATOR B
+sh_mode_0_69.png|layer|248|27|T,63,18.4,15,600,0.6,1,dim,SHIFT LEFT|T,179,18.4,15,600,0.6,1,dim,SHIFT RIGHT
+sh_mode_0_96.png|layer|174|27|T,87,18.4,15,600,0.6,1,dim,SCAN for SHIFT
+sh_mode_0_97.png|layer|108|36|T,54,18,18,700,1.2,1,rec,REC PADS
+sh_mode_0_98.png|layer|94|48|P,2,2,1-16,0,0
+sh_mode_0_99.png|layer|94|48|P,2,2,1-16,1,0
+sh_mode_0_100.png|layer|94|48|P,2,2,1-16,0,1
+sh_mode_0_101.png|layer|94|48|P,2,2,1-16,1,1
+sh_mode_0_102.png|layer|94|48
+sh_mode_0_103.png|layer|94|48|P,2,2,17-32,0,0
+sh_mode_0_104.png|layer|94|48|P,2,2,17-32,1,0
+sh_mode_0_105.png|layer|94|48|P,2,2,17-32,0,1
+sh_mode_0_106.png|layer|94|48|P,2,2,17-32,1,1
+sh_mode_0_108.png|layer|94|48|P,2,2,33-48,0,0
+sh_mode_0_109.png|layer|94|48|P,2,2,33-48,1,0
+sh_mode_0_110.png|layer|94|48|P,2,2,33-48,0,1
+sh_mode_0_111.png|layer|94|48|P,2,2,33-48,1,1
+sh_mode_0_113.png|layer|94|48|P,2,2,49-64,0,0
+sh_mode_0_114.png|layer|94|48|P,2,2,49-64,1,0
+sh_mode_0_115.png|layer|94|48|P,2,2,49-64,0,1
+sh_mode_0_116.png|layer|94|48|P,2,2,49-64,1,1
+sh_mode_0_123.png|layer|72|88|C,2,2,0
+sh_mode_0_124.png|layer|72|88|C,2,2,1
+sh_mode_0_125.png|layer|72|88|C,2,2,2
+sh_mode_0_126.png|layer|72|88|C,2,2,3
+sh_mode_0_127.png|layer|72|88|C,2,2,4
+sh_mode_0_128.png|layer|72|88|C,2,2,5
+sh_mode_0_129.png|layer|72|88|C,2,2,6
+sh_mode_0_130.png|layer|72|88|C,2,2,7
+sh_mode_0_132.png|layer|72|88|C,2,2,9
+sh_mode_0_134.png|layer|72|88|C,2,2,11
+sh_mode_0_136.png|layer|72|88|C,2,2,13
+sh_mode_0_138.png|layer|72|88|C,2,2,15
+sh_mode_0_140.png|layer|72|88|C,2,2,17
+sh_mode_0_142.png|layer|72|88|C,2,2,19
+sh_mode_0_144.png|layer|72|88|C,2,2,21
+sh_mode_0_146.png|layer|72|88|C,2,2,23
+sh_mode_0_148.png|layer|72|88|C,2,2,25
+sh_mode_0_150.png|layer|72|88|C,2,2,27
+sh_mode_0_152.png|layer|72|88|C,2,2,29
+sh_mode_0_154.png|layer|72|88|C,2,2,31
+sh_mode_0_155.png|layer|72|88
+sh_mode_1_0.png|layer|831|85|T,415,24,26,700,1.5,1,a,PERFORM ALL IS OFF|T,415,75.75,15,600,0.6,1,dim,ENABLE IT TO PERFORM ACROSS ALL 8 TRACKS SIMULTANEOUSLY
+sh_mode_1_1.png|layer|152|71|H,2,1,148,68
+sh_mode_1_9.png|layer|132|40|T,66,20,20,700,1.2,1,a,PATTERN 1
+sh_mode_1_10.png|layer|132|40|T,66,20,20,700,1.2,1,a,PATTERN 2
+sh_mode_1_11.png|layer|132|40|T,66,20,20,700,1.2,1,a,PATTERN 3
+sh_mode_1_12.png|layer|132|40|T,66,20,20,700,1.2,1,a,PATTERN 4
+sh_mode_1_13.png|layer|132|40|T,66,20,20,700,1.2,1,a,PATTERN 5
+sh_mode_1_14.png|layer|132|40|T,66,20,20,700,1.2,1,a,PATTERN 6
+sh_mode_1_15.png|layer|132|40|T,66,20,20,700,1.2,1,a,PATTERN 7
+sh_mode_1_16.png|layer|132|40|T,66,20,20,700,1.2,1,a,PATTERN 8
+sh_mode_2_0.png|layer|176|76|D,2,2,0
+sh_mode_2_1.png|layer|176|76|D,2,2,1
+sh_mode_2_101.png|layer|176|76|D,2,2,2
+sh_mode_2_102.png|layer|176|76|D,2,2,3
+sh_mode_2_103.png|layer|176|76|D,2,2,4
+sh_mode_2_104.png|layer|176|76|D,2,2,5
+sh_mode_2_105.png|layer|176|76|D,2,2,6
+sh_mode_2_106.png|layer|176|76|D,2,2,7
+sh_mode_2_107.png|layer|176|76|D,2,2,8
+sh_mode_2_108.png|layer|176|76|D,2,2,9
+sh_mode_2_10.png|layer|176|76|D,2,2,10
+sh_mode_2_176.png|layer|186|40|T,4,20,20,700,1.2,0,a,TRACK 1 LINKS
+sh_mode_2_177.png|layer|186|40|T,4,20,20,700,1.2,0,a,TRACK 2 LINKS
+sh_mode_2_178.png|layer|186|40|T,4,20,20,700,1.2,0,a,TRACK 3 LINKS
+sh_mode_2_179.png|layer|186|40|T,4,20,20,700,1.2,0,a,TRACK 4 LINKS
+sh_mode_2_180.png|layer|186|40|T,4,20,20,700,1.2,0,a,TRACK 5 LINKS
+sh_mode_2_181.png|layer|186|40|T,4,20,20,700,1.2,0,a,TRACK 6 LINKS
+sh_mode_2_182.png|layer|186|40|T,4,20,20,700,1.2,0,a,TRACK 7 LINKS
+sh_mode_2_183.png|layer|186|40|T,4,20,20,700,1.2,0,a,TRACK 8 LINKS
+sh_mode_2_184.png|layer|444|50|I,2,2,440,46
+sh_mode_2_185.png|layer|444|50|I,2,2,440,46
+sh_mode_2_186.png|layer|444|50|I,2,2,440,46
+sh_mode_2_187.png|layer|444|50|I,2,2,440,46
+sh_mode_2_188.png|layer|444|50|I,2,2,440,46
+sh_mode_2_189.png|layer|444|50|I,2,2,440,46
+sh_mode_2_190.png|layer|444|50|I,2,2,440,46
+sh_mode_2_191.png|layer|444|50|I,2,2,440,46
+sh_mode_2_192.png|layer|444|50|I,2,2,440,46
+sh_bg_0.png|bg|0|F,516,54,740,335|F,24,54,476,335|R,36,398,464,40|T,73,606.3,15,600,0.6,1,ink,1|T,147,606.3,15,600,0.6,1,ink,2|T,221,606.3,15,600,0.6,1,ink,3|T,295,606.3,15,600,0.6,1,ink,4|T,377,606.3,15,600,0.6,1,ink,5|T,451,606.3,15,600,0.6,1,ink,6|T,525,606.3,15,600,0.6,1,ink,7|T,599,606.3,15,600,0.6,1,ink,8|T,681,606.3,15,600,0.6,1,ink,9|T,755,606.3,15,600,0.6,1,ink,10|T,829,606.3,15,600,0.6,1,ink,11|T,903,606.3,15,600,0.6,1,ink,12|T,985,606.3,15,600,0.6,1,ink,13|T,1059,606.3,15,600,0.6,1,ink,14|T,1133,606.3,15,600,0.6,1,ink,15|T,1207,606.3,15,600,0.6,1,ink,16
+sh_bg_1.png|bg|1|G,24,71,1065,274|T,1170,182.75,15,600,0.6,1,dim,STATES OF|T,108,603,20,700,0.8,1,ink,T1|T,260,603,20,700,0.8,1,ink,T2|T,412,603,20,700,0.8,1,ink,T3|T,564,603,20,700,0.8,1,ink,T4|T,716,603,20,700,0.8,1,ink,T5|T,868,603,20,700,0.8,1,ink,T6|T,1020,603,20,700,0.8,1,ink,T7|T,1172,603,20,700,0.8,1,ink,T8
+sh_bg_2.png|bg|2|G,24,10,764,142|T,40,35,15,600,0.6,0,dim,PLUGIN|R,216,15,488,40|T,40,81,15,600,0.6,0,dim,GROUP|R,216,61,488,40|T,40,127,15,600,0.6,0,dim,PAGE|R,216,107,488,40|R,30,168,160,30|R,227,168,160,30|R,424,168,160,30|R,622,168,160,30|R,30,248,160,30|R,227,248,160,30|R,424,248,160,30|R,622,248,160,30|R,30,328,160,30|R,227,328,160,30|R,424,328,160,30|R,622,328,160,30|R,30,408,160,30|R,227,408,160,30|R,424,408,160,30|R,622,408,160,30|F,804,10,452,466|T,1238,35,12,600,0.48,2,dim,TAP A ROW TO LINK IT NEXT|T,826,73,16,600,0.64,0,dim,CC 1|R,896,54,346,38|T,826,120,16,600,0.64,0,dim,CC 2|R,896,101,346,38|T,826,167,16,600,0.64,0,dim,CC 3|R,896,148,346,38|T,826,214,16,600,0.64,0,dim,CC 4|R,896,195,346,38|T,826,261,16,600,0.64,0,dim,CC 5|R,896,242,346,38|T,826,308,16,600,0.64,0,dim,CC 6|R,896,289,346,38|T,826,355,16,600,0.64,0,dim,CC 7|R,896,336,346,38|T,826,402,16,600,0.64,0,dim,CC 8|R,896,383,346,38|T,826,449,16,600,0.64,0,dim,PAN|R,896,430,346,38|R,24,562,1232,40
+sh_knob_r30_7bf6c1fa.png|knob|30|70|8960
+sh_knob_r32_7bf6c1fa.png|knob|32|74|9472
+sh_knob_r34_7bf6c1fa.png|knob|34|78|9984
+sh_name_CC1.png|name|CC 1
+sh_name_CC2.png|name|CC 2
+sh_name_CC3.png|name|CC 3
+sh_name_CC4.png|name|CC 4
+sh_name_CC5.png|name|CC 5
+sh_name_CC6.png|name|CC 6
+sh_name_CC7.png|name|CC 7
+sh_name_CC8.png|name|CC 8
+sh_name_Gate.png|name|Gate
+sh_name_Length.png|name|Length
+sh_name_LengthA.png|name|Length A
+sh_name_LengthB.png|name|Length B
+sh_name_Note.png|name|Note
+sh_name_Pan.png|name|Pan
+sh_name_Probability.png|name|Probability
+sh_name_PulseA.png|name|Pulse A
+sh_name_PulseB.png|name|Pulse B
+sh_name_RandomDensity.png|name|Random Density
+sh_name_RandomMax.png|name|Random Max
+sh_name_RandomMin.png|name|Random Min
+sh_name_Ratchets.png|name|Ratchets
+sh_name_Resolution.png|name|Resolution
+sh_name_RotateA.png|name|Rotate A
+sh_name_RotateB.png|name|Rotate B
+sh_name_Shuffle.png|name|Shuffle
+sh_name_TrackLength.png|name|Track Length
+sh_name_TrackPan.png|name|Track Pan
+sh_name_TrackProbability.png|name|Track Probability
+sh_name_TrackVelocity.png|name|Track Velocity
+sh_name_Velocity.png|name|Velocity
+sh_pop_0_st_cond.png|pop|670|388
+sh_popopt_0_st_cond_0_off.png|opt|--|0|130|40|1
+sh_popopt_0_st_cond_0_on.png|opt|--|1|130|40|1
+sh_popopt_0_st_cond_10_off.png|opt|3:4|0|130|40|1
+sh_popopt_0_st_cond_10_on.png|opt|3:4|1|130|40|1
+sh_popopt_0_st_cond_11_off.png|opt|4:4|0|130|40|1
+sh_popopt_0_st_cond_11_on.png|opt|4:4|1|130|40|1
+sh_popopt_0_st_cond_12_off.png|opt|1:5|0|130|40|1
+sh_popopt_0_st_cond_12_on.png|opt|1:5|1|130|40|1
+sh_popopt_0_st_cond_13_off.png|opt|2:5|0|130|40|1
+sh_popopt_0_st_cond_13_on.png|opt|2:5|1|130|40|1
+sh_popopt_0_st_cond_14_off.png|opt|3:5|0|130|40|1
+sh_popopt_0_st_cond_14_on.png|opt|3:5|1|130|40|1
+sh_popopt_0_st_cond_15_off.png|opt|4:5|0|130|40|1
+sh_popopt_0_st_cond_15_on.png|opt|4:5|1|130|40|1
+sh_popopt_0_st_cond_16_off.png|opt|5:5|0|130|40|1
+sh_popopt_0_st_cond_16_on.png|opt|5:5|1|130|40|1
+sh_popopt_0_st_cond_17_off.png|opt|1:6|0|130|40|1
+sh_popopt_0_st_cond_17_on.png|opt|1:6|1|130|40|1
+sh_popopt_0_st_cond_18_off.png|opt|2:6|0|130|40|1
+sh_popopt_0_st_cond_18_on.png|opt|2:6|1|130|40|1
+sh_popopt_0_st_cond_19_off.png|opt|3:6|0|130|40|1
+sh_popopt_0_st_cond_19_on.png|opt|3:6|1|130|40|1
+sh_popopt_0_st_cond_1_off.png|opt|1ST|0|130|40|1
+sh_popopt_0_st_cond_1_on.png|opt|1ST|1|130|40|1
+sh_popopt_0_st_cond_20_off.png|opt|4:6|0|130|40|1
+sh_popopt_0_st_cond_20_on.png|opt|4:6|1|130|40|1
+sh_popopt_0_st_cond_21_off.png|opt|5:6|0|130|40|1
+sh_popopt_0_st_cond_21_on.png|opt|5:6|1|130|40|1
+sh_popopt_0_st_cond_22_off.png|opt|6:6|0|130|40|1
+sh_popopt_0_st_cond_22_on.png|opt|6:6|1|130|40|1
+sh_popopt_0_st_cond_23_off.png|opt|1:7|0|130|40|1
+sh_popopt_0_st_cond_23_on.png|opt|1:7|1|130|40|1
+sh_popopt_0_st_cond_24_off.png|opt|2:7|0|130|40|1
+sh_popopt_0_st_cond_24_on.png|opt|2:7|1|130|40|1
+sh_popopt_0_st_cond_25_off.png|opt|3:7|0|130|40|1
+sh_popopt_0_st_cond_25_on.png|opt|3:7|1|130|40|1
+sh_popopt_0_st_cond_26_off.png|opt|4:7|0|130|40|1
+sh_popopt_0_st_cond_26_on.png|opt|4:7|1|130|40|1
+sh_popopt_0_st_cond_27_off.png|opt|5:7|0|130|40|1
+sh_popopt_0_st_cond_27_on.png|opt|5:7|1|130|40|1
+sh_popopt_0_st_cond_28_off.png|opt|6:7|0|130|40|1
+sh_popopt_0_st_cond_28_on.png|opt|6:7|1|130|40|1
+sh_popopt_0_st_cond_29_off.png|opt|7:7|0|130|40|1
+sh_popopt_0_st_cond_29_on.png|opt|7:7|1|130|40|1
+sh_popopt_0_st_cond_2_off.png|opt|NO 1ST|0|130|40|1
+sh_popopt_0_st_cond_2_on.png|opt|NO 1ST|1|130|40|1
+sh_popopt_0_st_cond_30_off.png|opt|1:8|0|130|40|1
+sh_popopt_0_st_cond_30_on.png|opt|1:8|1|130|40|1
+sh_popopt_0_st_cond_31_off.png|opt|2:8|0|130|40|1
+sh_popopt_0_st_cond_31_on.png|opt|2:8|1|130|40|1
+sh_popopt_0_st_cond_32_off.png|opt|3:8|0|130|40|1
+sh_popopt_0_st_cond_32_on.png|opt|3:8|1|130|40|1
+sh_popopt_0_st_cond_33_off.png|opt|4:8|0|130|40|1
+sh_popopt_0_st_cond_33_on.png|opt|4:8|1|130|40|1
+sh_popopt_0_st_cond_34_off.png|opt|5:8|0|130|40|1
+sh_popopt_0_st_cond_34_on.png|opt|5:8|1|130|40|1
+sh_popopt_0_st_cond_35_off.png|opt|6:8|0|130|40|1
+sh_popopt_0_st_cond_35_on.png|opt|6:8|1|130|40|1
+sh_popopt_0_st_cond_36_off.png|opt|7:8|0|130|40|1
+sh_popopt_0_st_cond_36_on.png|opt|7:8|1|130|40|1
+sh_popopt_0_st_cond_37_off.png|opt|8:8|0|130|40|1
+sh_popopt_0_st_cond_37_on.png|opt|8:8|1|130|40|1
+sh_popopt_0_st_cond_38_off.png|opt|FILL|0|130|40|1
+sh_popopt_0_st_cond_38_on.png|opt|FILL|1|130|40|1
+sh_popopt_0_st_cond_39_off.png|opt|NO FILL|0|130|40|1
+sh_popopt_0_st_cond_39_on.png|opt|NO FILL|1|130|40|1
+sh_popopt_0_st_cond_3_off.png|opt|1:2|0|130|40|1
+sh_popopt_0_st_cond_3_on.png|opt|1:2|1|130|40|1
+sh_popopt_0_st_cond_40_off.png|opt|PRE|0|130|40|1
+sh_popopt_0_st_cond_40_on.png|opt|PRE|1|130|40|1
+sh_popopt_0_st_cond_41_off.png|opt|NO PRE|0|130|40|1
+sh_popopt_0_st_cond_41_on.png|opt|NO PRE|1|130|40|1
+sh_popopt_0_st_cond_42_off.png|opt|NEI|0|130|40|1
+sh_popopt_0_st_cond_42_on.png|opt|NEI|1|130|40|1
+sh_popopt_0_st_cond_43_off.png|opt|NO NEI|0|130|40|1
+sh_popopt_0_st_cond_43_on.png|opt|NO NEI|1|130|40|1
+sh_popopt_0_st_cond_4_off.png|opt|2:2|0|130|40|1
+sh_popopt_0_st_cond_4_on.png|opt|2:2|1|130|40|1
+sh_popopt_0_st_cond_5_off.png|opt|1:3|0|130|40|1
+sh_popopt_0_st_cond_5_on.png|opt|1:3|1|130|40|1
+sh_popopt_0_st_cond_6_off.png|opt|2:3|0|130|40|1
+sh_popopt_0_st_cond_6_on.png|opt|2:3|1|130|40|1
+sh_popopt_0_st_cond_7_off.png|opt|3:3|0|130|40|1
+sh_popopt_0_st_cond_7_on.png|opt|3:3|1|130|40|1
+sh_popopt_0_st_cond_8_off.png|opt|1:4|0|130|40|1
+sh_popopt_0_st_cond_8_on.png|opt|1:4|1|130|40|1
+sh_popopt_0_st_cond_9_off.png|opt|2:4|0|130|40|1
+sh_popopt_0_st_cond_9_on.png|opt|2:4|1|130|40|1
+sh_seg_trk_speed_0_off.png|opt|1/8X|0|76|33|0
+sh_seg_trk_speed_0_on.png|opt|1/8X|1|76|33|0
+sh_seg_trk_speed_1_off.png|opt|1/4X|0|76|33|0
+sh_seg_trk_speed_1_on.png|opt|1/4X|1|76|33|0
+sh_seg_trk_speed_2_off.png|opt|1/2X|0|76|33|0
+sh_seg_trk_speed_2_on.png|opt|1/2X|1|76|33|0
+sh_seg_trk_speed_3_off.png|opt|3/4X|0|76|33|0
+sh_seg_trk_speed_3_on.png|opt|3/4X|1|76|33|0
+sh_seg_trk_speed_4_off.png|opt|1X|0|76|33|0
+sh_seg_trk_speed_4_on.png|opt|1X|1|76|33|0
+sh_seg_trk_speed_5_off.png|opt|3/2X|0|76|33|0
+sh_seg_trk_speed_5_on.png|opt|3/2X|1|76|33|0
+sh_seg_trk_speed_6_off.png|opt|2X|0|76|33|0
+sh_seg_trk_speed_6_on.png|opt|2X|1|76|33|0

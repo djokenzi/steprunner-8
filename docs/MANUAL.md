@@ -1,16 +1,16 @@
-# StepRunner-8 — User Manual
+# StepRunner-8: User Manual
 
-Version 1.2.0 · [Demo and mapping video on YouTube](https://youtu.be/jZ22XHM5tb0)
+Version 2.0.0 · tested on an MPC Live (first generation) with MPC OS 3.11
 
 StepRunner-8 is an 8-track, 64-step sequencer for Akai MPC standalone, loaded as a plugin on a plugin track. It makes
-no sound of its own: it sends MIDI to other tracks, usually a drum program. Each step can have a condition, a
-probability and its own values ("locks") for velocity, length, pan and eight CCs.
+no sound of its own: it plays another track, usually a drum program or DrumSynth, and moves its parameters. Each step
+can have a condition, a probability and its own values ("locks") for velocity, length, pan and eight parameters (CC 1-8).
 
 **Contents**
 
-1. [Installation and first setup](#1-installation-and-first-setup)
+1. [Installation and first steps](#1-installation-and-first-steps)
 2. [The screen](#2-the-screen)
-3. [SETUP](#3-setup)
+3. [The SETUP tab](#3-the-setup-tab)
 4. [PATTERN EDIT](#4-pattern-edit)
 5. [TRACK EDIT](#5-track-edit)
 6. [STEP EDIT](#6-step-edit)
@@ -19,53 +19,59 @@ probability and its own values ("locks") for velocity, length, pan and eight CCs
 9. [Random and clear buttons](#9-random-and-clear-buttons)
 10. [Step conditions](#10-step-conditions)
 11. [The PERFORM tab](#11-the-perform-tab)
-12. [MIDI details](#12-midi-details)
-13. [Undo, saving and limits](#13-undo-saving-and-limits)
+12. [The pads and recording](#12-the-pads-and-recording)
+13. [PRINT](#13-print)
+14. [Presets](#14-presets)
+15. [Undo, saving and limits](#15-undo-saving-and-limits)
+16. [MPC OS versions](#16-mpc-os-versions)
+
+The Theme Editor has [its own guide](THEME-EDITOR.md).
 
 ---
 
-## 1. Installation and first setup
+## 1. Installation and first steps
 
 ### Install
 
-1. Download `StepRunner-8-<version>-mpc-armv7.zip` from the [Releases](https://github.com/djokenzi/steprunner-8/releases) page.
-2. Follow `INSTALL.md` inside the zip. It copies the plugin to the MPC and adds it to the plugin list
-   (it backs up `MPC.settings` first and restarts MPC).
+1. Download `StepRunner-8-2.0.0-mpc-sdk.zip` from the [Releases](https://github.com/djokenzi/steprunner-8/releases) page and unzip it.
+2. Remove an older StepRunner-8 from the MPC (it has the same plugin id).
+3. Copy the folder `djokenzi - VST - StepRunner-8` into a folder named `VST2 Plugins` at the top of a drive (SD card, USB
+   drive or the internal drive).
+4. On the MPC open *Preferences → Enhancements* and turn on **Enable Enhancements** and **External Plugin Support**
+   (MPC OS 3.10.1 or later).
+5. Restart the MPC.
 
-### Connect it to a drum program
+### First steps
 
-1. Create a **plugin track** and load **StepRunner-8** on it.
-2. Create a **drum track** with your drum program.
-3. Set the drum track's **MIDI input** to the port **StepRunner-8**. If the port is not listed, enable it as a
-   Track input in *Preferences → MIDI*.
-4. Press **PLAY** on the MPC. StepRunner-8 follows the MPC's tempo and transport.
+1. Put a **drum program**, **DrumSynth** or a drum plugin on a track.
+2. Create a **plugin track** and load **StepRunner-8** on it.
+3. Open the **SETUP** tab and tap **SCAN**. If there is a drum program, it is chosen for you. Otherwise choose what to
+   play with the PLUGIN arrows.
+4. Load a preset ([14](#14-presets)), or tap steps on the **PROGRAM** tab.
+5. Press **PLAY** on the MPC. StepRunner-8 follows the MPC's tempo and transport, and always starts on step 1. When you
+   record with a count-in, it waits for the count-in to end.
 
-By default the eight tracks play notes **36–43** on MIDI channel **1**, which are pads **A01–A08** of a drum program:
-T1 plays A01, T2 plays A02, and so on.
-
-### Getting the CC locks onto the pads
-
-The CC locks only do something once the MPC knows which pad parameter each CC controls. **CREATE DEFAULT MAP**
-(in SETUP, see [3.4](#34-create-default-map)) writes those mappings into your saved project for you.
+Until you choose a target, StepRunner-8 is silent.
 
 ---
 
 ## 2. The screen
 
-StepRunner-8 has two tabs at the bottom of the plugin screen: **PROGRAM** (programming) and **PERFORM** (playing live).
+StepRunner-8 has three tabs at the bottom of the plugin screen: **PROGRAM** (programming), **PERFORM** (playing live) and
+**SETUP** (what to play and which parameters to move).
 
 ![PROGRAM tab in TRACK EDIT](manual/track-edit.png)
 
 ### Mode buttons
 
-Along the top are the mode buttons: **STEP EDIT**, **TRACK EDIT**, **PATTERN EDIT** and **SETUP**.
+Along the top of the PROGRAM tab are the mode buttons: **STEP EDIT**, **TRACK EDIT** and **PATTERN EDIT**.
 
-- One of the four is always lit. Tapping the lit one does nothing.
-- A new StepRunner-8 opens on **SETUP**. A saved project opens on the screen it was saved on.
+- One of the three is always lit. Tapping the lit one does nothing.
+- In a new StepRunner-8 PROGRAM shows **PATTERN EDIT**. A saved project shows the mode it was saved in.
 - The slot on the left of the mode buttons holds a fifth button:
   - **TIMING** in STEP EDIT;
   - **EUCLIDIAN** in TRACK EDIT;
-  - nothing in PATTERN EDIT and SETUP.
+  - nothing in PATTERN EDIT.
 - The two arrow buttons **◀ ▶** on the far left of the top row are shown in every mode. In PATTERN EDIT, TRACK EDIT and
   STEP EDIT they switch the left section between its two pages (see [TRACK EDIT](#5-track-edit)). Each mode keeps
   its own page. An arrow with no page in its direction is dim. In the other modes both are dim and do nothing.
@@ -74,7 +80,7 @@ Along the top are the mode buttons: **STEP EDIT**, **TRACK EDIT**, **PATTERN EDI
 
 - The **left section** holds the random/clear buttons, or the TIMING or EUCLIDIAN tools.
 - The **right panel** shows the settings of the current mode.
-- Each mode has its own colour: **orange** for PATTERN EDIT and SETUP, **violet** for TRACK EDIT, **teal** for STEP EDIT
+- Each mode has its own colour: **orange** for PATTERN EDIT, **violet** for TRACK EDIT, **teal** for STEP EDIT
   and TIMING, and **green** for EUCLIDIAN.
 
 ### Bottom area
@@ -84,10 +90,12 @@ Along the top are the mode buttons: **STEP EDIT**, **TRACK EDIT**, **PATTERN EDI
 | Message strip | Short messages, e.g. *Copied 2 steps*, *Pattern 3 Cued* |
 | **T1 … T8** | Select the track you are editing |
 | **1-16 … 49-64** | Select which 16 of the 64 steps are shown. A thin bar on a page button shows where the selected track is playing. The page does not follow the play-head. |
-| **UNDO / REDO** | Undo and redo (see [13](#13-undo-saving-and-limits)) |
-| **COPY / PASTE** | Copies and pastes what fits the mode: steps (STEP EDIT), a track (TRACK EDIT) or a page (PATTERN EDIT). Hidden in SETUP. |
-| **SHIFT** | STEP EDIT only: select several steps |
+| **UNDO / REDO** | Undo and redo (see [15](#15-undo-saving-and-limits)) |
+| **COPY / PASTE** | Copies and pastes what fits the mode: steps (STEP EDIT), a track (TRACK EDIT) or a page (PATTERN EDIT). |
+| **SHIFT** | STEP EDIT only: select several steps. Only on MPC OS versions where the MPC's own SHIFT button cannot be used (see [STEP EDIT](#6-step-edit)). |
 | Step cells 1–16 | The 16 steps of the shown page |
+
+A muted track has a red T button. When all eight are muted, the message strip says *All tracks are muted*.
 
 ### Step cells
 
@@ -99,95 +107,79 @@ Along the top are the mode buttons: **STEP EDIT**, **TRACK EDIT**, **PATTERN EDI
 | Lighter cell with a white bar on top | Play-head (only while playing, on the page where the track is) |
 | Red outline | Selected step (STEP EDIT and TIMING) |
 
-Tapping a cell **toggles the trig** in PATTERN EDIT, TRACK EDIT, SETUP and EUCLIDIAN. In STEP EDIT and TIMING a tap only
+Tapping a cell **toggles the trig** in PATTERN EDIT, TRACK EDIT and EUCLIDIAN. In STEP EDIT and TIMING a tap only
 **selects** the step and never changes the trig.
 
 ---
 
-## 3. SETUP
+## 3. The SETUP tab
 
-![SETUP](manual/setup.png)
+![SETUP tab](manual/setup.png)
 
-| Control | What it does |
+SETUP decides what StepRunner-8 plays and which parameters its CC lanes move. There is no MIDI Learn and no MIDI port.
+In the picture the target is a drum program, with the links of the *Default Drum Program* map.
+
+### Choosing what to play
+
+1. Tap **SCAN**. It looks for the plugins and tracks of the project. Tap it again after you add or remove a track, or
+   load another kit on the track you play. A scan runs by itself only after you load a project with a saved target, or a
+   preset that needs one.
+2. Choose the plugin or track with the **PLUGIN** arrows. That is the **target**: the patterns and the pads play it, and
+   nothing else.
+
+The choice is saved with the project. If the target is removed, its name stays with a `?` in front, and StepRunner-8 is
+silent until it is back or you choose another. A target that takes no notes, such as an effect, can be linked as below;
+the bottom line then says where the notes stay.
+
+T1-T8 get the notes the target listens to:
+
+| Target | Notes |
 |---|---|
-| **Global MIDI CH** | Sets the MIDI channel of all 8 tracks at once (1–16). Shows *MIXED* if the tracks differ. |
-| **TRACK SETUP** | Channel, note and CC numbers of the selected track ([3.1](#31-track-setup)) |
-| **RANDOM SETUP** | Settings of the random generators of the selected track ([3.2](#32-random-setup)) |
-| **CREATE DEFAULT MAP** | Writes MIDI Learn mappings into the saved project ([3.4](#34-create-default-map)) |
-| **FETCH NOTES** | Reads the pad notes from the saved project ([3.3](#33-fetch-notes-and-fetch-cc-values)) |
-| **FETCH CC VALUES** | Reads the pads' current values from the saved project ([3.3](#33-fetch-notes-and-fetch-cc-values)) |
+| Drum program | the notes of its pads A01-A08, read from the program itself |
+| DrumSynth Multi | its pads 1-8 |
+| Plugin with a *Base Note* parameter (such as DS-8) | that note and the seven after it |
+| Machinedrum Module, Machinemodule, 6W6, 8W8, CW-78, 9W9, 8X8, 9X9, TR-MPC, Lucky Dip | notes 0-7 |
+| Anything else (keygroups, synths, other plugins) | 36-43 |
 
-The left side of the SETUP screens shows the StepRunner-8 logo; the random and clear buttons are not shown here.
+If the pad notes change later, the tracks follow. A note you set by hand in TRACK EDIT stays, also with another target.
 
-### 3.1 TRACK SETUP
+### Linking parameters to CC 1-8
 
-![TRACK SETUP](manual/track-setup.png)
+1. Choose a section with **GROUP** and a page with **PAGE**. The 16 tiles are the target's Q-Links, laid out like the
+   MPC's knobs. The last groups hold the parameters that are on no Q-Link.
+2. Choose a track with **T1-T8**.
+3. Tap a tile. It is linked to the CC with the orange outline in the list on the right, and the outline moves on to the
+   next free one. Tap the tile again to remove the link.
+4. To choose the CC yourself, tap it in the list first, then tap the tile. If that CC already has a link, the new one
+   replaces it.
 
-The settings of the selected track (the title shows *SETUP TRACK n*):
+From then on the lane works everywhere: CC locks, RND CC, TRACK VALUES and PERFORM ALL. The knobs show the parameter's name.
 
-| Knob | Range | Meaning |
-|---|---|---|
-| **MIDI CH** | 1–16 | Channel the track sends on |
-| **Note** | 0–127 | Note the track plays |
-| **CC 1–8 Number** | 0–127 | CC number each CC lock is sent on (defaults: [12.1](#121-defaults)) |
+- A lock moves the parameter on its step. The next step without a lock puts back the value it had before.
+- Turning the knob on the target itself changes that resting value.
+- A lane without a link does nothing.
+- **TEST** moves the last linked parameter for two seconds, so you can hear which one it is.
+- **CLEAR TRACK** removes the track's links. **COPY TO ALL** gives them to all eight tracks; on drum programs and
+  DrumSynth Multi each track gets the same parameter of its own pad or drum.
+- On this tab the hardware Q-Links turn the track's eight lanes.
+- Links are saved with the project. A `?` before a name means that its plugin is not there (yet). UNDO does not cover links.
 
-- Every knob takes effect immediately; there is no COMMIT. Tap **SETUP** to go back to the SETUP panel.
-- A red **IN USE** tag on a CC number knob means that number is already sent elsewhere: by another CC of this track,
-  by another track (on any channel), by a pan CC or CC 10. It is only a warning; the number is kept.
-- The base values (what a CC goes back to after a locked step) are set in TRACK EDIT → **TRACK VALUES**, or read from the
-  project with FETCH CC VALUES.
+### Pan
 
-### 3.2 RANDOM SETUP
+**PAN** is the last row of the list. On drum programs and DrumSynth Multi it is always the pan of the track's own pad or drum
+and cannot be changed. For any other target tap **PAN**, then a tile. It does not have to be a pan.
 
-![RANDOM SETUP](manual/random-setup.png)
+### What can be linked
 
-Each track has its own settings for the random generators (the title shows *RANDOM TRACK n*; switch tracks with T1–T8):
+- **Plugins** from the `VST2 Plugins` folder.
+- **Drum programs**, by track name: the pad of the selected track. Groups: MAIN, ENVELOPES, LFO, VELOCITY, RANDOM,
+  ARTICULATION, DRUM FX, LAYERS, LAYER 1-8, and ALL: KIT for the whole program.
+- **DrumSynth Multi**: the drum of the selected track. Groups: SYNTH, TRANS/DIST, EQ/COMP, SENDS, and ALL: SEND FX, MIXER and
+  OTHER for all drums.
+- **Other Akai / AIR plugins** (TubeSynth and so on), with their own Q-Link pages where the MPC has them.
+- **Keygroups**: MAIN, FILTER 2, ENVELOPES, AUX ENVELOPE, LFO, VELOCITY, NOTES 1-4, GLOBAL and KEYGROUP 1-8.
 
-- **Random Density** (0–100 %, default 50 %): how many steps get a trig, or how many trigs get a new value.
-- **Random Min / Random Max** (0–127): the range of the random values.
-
-Tap **SETUP** to go back to the SETUP panel.
-
-### 3.3 FETCH NOTES and FETCH CC VALUES
-
-Both read the **saved** project file and change only StepRunner-8:
-
-- **FETCH CC VALUES**: for all 8 tracks, each CC that is mapped to a pad parameter gets that parameter's current
-  value as its base value. The pad's pan is read too. Message: *Read n CC values*.
-- **FETCH NOTES**: each track whose CCs are mapped to a pad gets that pad's note. Use it if your pads do not use notes
-  36–43. Message: *Read n notes*.
-
-The project must be **saved with StepRunner-8 in it**. Otherwise you see *Save the project first* or
-*No saved project found*. Changes you made in the MPC after saving are not seen until you save again.
-
-### 3.4 CREATE DEFAULT MAP
-
-Use this to map the CC locks to the pads of a drum program automatically. The steps are also shown in the
-[demo and mapping video](https://youtu.be/jZ22XHM5tb0).
-
-1. **Save the project.** Saving it under a new name is recommended, rather than overwriting your existing project.
-2. Tap **CREATE DEFAULT MAP**.
-   - If the project is not saved, you see **PROJECT NOT SAVED**.
-   - If there are several saved copies, StepRunner-8 asks *Which project is open?* Mark the open one and tap COMMIT.
-   - If the project has no drum track, you see **NO DRUM TRACK**.
-3. A list of the project's drum tracks appears. Tap the drum track to map to (it turns orange) and tap **COMMIT**.
-   **CANCEL** closes the list without changing anything.
-4. For every track, StepRunner-8 maps track *n* to pad *A0n* of that drum track:
-
-   | StepRunner-8 | Pad parameter |
-   |---|---|
-   | CC 1 | Tuning |
-   | CC 2 | Filter Cutoff |
-   | CC 3 | Filter Resonance |
-   | CC 4 | Send 1 |
-   | CC 5 | Send 2 |
-   | Pan | Pad Pan |
-
-   A CC or pad parameter that is already mapped is left alone.
-5. The message **n VALUES MAPPED** asks you to **close the project and open it again without saving it first**.
-   Saving first would overwrite the new mappings with the MPC's old ones.
-
-The chosen drum track is remembered and used by FETCH CC VALUES and FETCH NOTES.
+If several parameters have the same name, a number tells them apart: *5: Send* is the fifth *Send*.
 
 ---
 
@@ -203,6 +195,7 @@ PATTERN EDIT holds the settings of the whole pattern:
   pages are copied onto the new, empty pages. Pages that already hold trigs are never overwritten.
 - **SHIFT ◀ / ▶**: moves every track of the pattern one step earlier / later (each round its own length), as SHIFT in
   TRACK EDIT. UNDO takes it back. Hidden while SHUFFLE EDIT is on.
+- **PRINT**: turns the pattern into an MPC clip or writes it into the arrangement ([13](#13-print)).
 - **COPY PTN / PASTE PTN**: copy the playing pattern and paste it over the playing pattern. Its eight states go along
   and replace the states of the pattern you paste into.
 - In PATTERN EDIT the random buttons act on **all 8 tracks**. CLR STEPS and CLR LOCKS still clear only the selected
@@ -247,6 +240,7 @@ The settings of the selected track:
 |---|---|---|
 | **TRACK LENGTH 16 / 32 / 48 / 64** | | Quick length buttons (with the same page copying as PATTERN LENGTH) |
 | **Track Length** | 1–64 | Any length, e.g. 13 for a polymetric track |
+| **Note** | 0–127 | The note the track plays. SETUP sets it for the target; a note you set by hand stays. |
 | **TRACK VALUES** | | Opens the track's values (below) |
 | **SHIFT ◀ / ▶** | | Moves every step of the track one step earlier / later, with its locks, conditions and timing. Steps wrap round the track's length. On a Euclidean track the rhythm moves too. Works in EUCLIDIAN as well. |
 | **DIRECTION** | FWD, BWD, FBWD, BFWD | Forwards, backwards, or back and forth: FBWD starts forwards, BFWD starts backwards (from the last step) |
@@ -265,10 +259,10 @@ other modes they are the step's locks again.
 | Knob | Range | Meaning |
 |---|---|---|
 | **Velocity** | 1–127 | Velocity of trigs without a velocity lock |
-| **Pan** | L64 … C … R63 | The pad's pan (sent at once); trigs without a pan lock return to it. `--` = not known yet (see FETCH CC VALUES) |
+| **Pan** | L64 … C … R63 | The pan of the pad or linked parameter; trigs without a pan lock return to it. `--` = not known yet |
 | **Length** | 0.25–16 steps | Note length of trigs without a length lock |
 | **Prob** | 0–100 % | Chance of every trig of the track, on top of each step's own probability. NO LOCKS ignores it. |
-| **CC 1–8** | 0–127 | The CC's base value (sent at once); a CC lock returns to it, as in [12.3](#123-base-values). `--` = none |
+| **CC 1–8** | 0–127 | The linked parameter's own value; a CC lock returns to it, see [SETUP](#linking-parameters-to-cc-1-8). `--` = none |
 
 The random buttons act on the selected track. **▶** shows a second page of random buttons, **◀** goes back to the
 first. The page stays as it is when you switch modes.
@@ -283,8 +277,17 @@ RND COND / TIMING / RATCHETS ignore *Random Density*: every trig gets a new valu
 CLR LOCKS stay on page 2. With CLR LOCKS lit the buttons read **CLR COND / CLR TIMING / CLR RATCHETS** and clear that
 setting from the whole track.
 
-**COPY TRK / PASTE TRK** copy a whole track, keeping the target
-track's channel, note and CC numbers.
+**COPY TRK / PASTE TRK** copy a whole track. The track you paste into keeps its own note.
+
+### RANDOM SETUP
+
+![RANDOM SETUP](manual/random-setup.png)
+
+**RANDOM SETUP**, next to CLR LOCKS, opens the settings of the random generators. The RND buttons stay on the left, so
+you can try a setting at once. Tap it again, or **TRACK EDIT**, to go back. Each track has its own settings:
+
+- **Random Density** (0–100 %, default 50 %): how many steps get a trig, or how many trigs get a new value.
+- **Random Min / Random Max** (0–127): the range of the random values.
 
 ---
 
@@ -298,8 +301,10 @@ STEP EDIT sets the **locks** of individual steps.
 
 - Tap a step to select it (red outline). In STEP EDIT a tap never adds or removes a trig; do that in TRACK EDIT or
   PATTERN EDIT.
-- With **SHIFT** lit, taps add steps to the selection or remove them. With several steps selected, every knob writes
-  to all of them.
+- Hold the MPC's **SHIFT** button and tap: taps add steps to the selection or remove them. With several
+  steps selected, every knob writes to all of them.
+- StepRunner-8 finds the MPC's SHIFT during a SCAN, once each time the MPC is started. Until then STEP EDIT says
+  *SCAN for SHIFT*. On MPC versions where it cannot be read, a **SHIFT** button on the screen does the same while lit.
 
 **STEP LOCKS** (`--` means no lock):
 
@@ -310,10 +315,10 @@ STEP EDIT sets the **locks** of individual steps.
 | **Pan** | L64 … C … R63 | the track's pan (shown in brackets once known, e.g. *(L20)*) |
 | **Length** | 0.25–16 steps | track gate |
 | **Probability** | 0–100 % | 100 % |
-| **CC 1–8** | 0–127 | nothing sent (or the base value, see [12.3](#123-base-values)) |
+| **CC 1–8** | 0–127 | the linked parameter's own value |
 
-- If a CC has a base value, a step without a lock shows it in brackets, e.g. *(64)*, and the knob starts from there.
-  VELOCITY and PAN do the same with the track's values (TRACK VALUES; pan from FETCH CC VALUES).
+- If a CC is linked, a step without a lock shows the parameter's own value in brackets, e.g. *(64)*, and the knob starts from there.
+  VELOCITY and PAN do the same with the track's values (TRACK VALUES).
 - Turn a knob fully down to `--` to remove its lock. The knob stays at `--` (it does not jump to the track's value)
   until you select another step.
 
@@ -384,7 +389,7 @@ The generated steps play in the track's direction (DIRECTION in TRACK EDIT): the
 head runs forwards, backwards, FBWD or BFWD.
 
 Step conditions and locks stay as they are; only the trigs are generated. If you leave EUCLIDIAN without COMMIT, the
-generators keep running on that track (green cells) and is saved with the project. Tap EUCLIDIAN or TRACK EDIT to leave.
+generators keep running on that track (green cells) and are saved with the project. Tap EUCLIDIAN or TRACK EDIT to leave.
 
 ---
 
@@ -446,7 +451,7 @@ The effect pads act on all 8 tracks and are violet while on.
 
 | Pad | Effect |
 |---|---|
-| **STOP CC** | No CC messages go out while it is on (CC locks, base values, pan, PERFORM ALL); notes keep playing. Switched off, every track sends its base values and pan again on its next step. |
+| **STOP CC** | CC locks, pan and PERFORM ALL's CC offsets do nothing while it is on; notes keep playing |
 | **NO LOCKS** | Plays the trigs without conditions, probability, locks, timing or ratchets |
 | **ECHO** | Every note repeats 3 times, an 8th note apart, getting quieter |
 | **GHOST** | Every empty step plays a quiet ghost note |
@@ -473,7 +478,7 @@ The effect pads act on all 8 tracks and are violet while on.
 | **Pan** | Pan of steps without a pan lock |
 | **Length** | Each track's gate |
 | **Probability** | Lowers the probability of plain steps (100 %, no condition) |
-| **CC 1–8** | Moves each track's base value of that CC (only tracks with a base value) |
+| **CC 1–8** | Moves the parameter linked to that CC on each track (only tracks with a link) |
 
 Locks are never changed: they still play on their steps.
 
@@ -494,65 +499,93 @@ Locks are never changed: they still play on their steps.
 
 ---
 
-## 12. MIDI details
+## 12. The pads and recording
 
-### 12.1 Defaults
+StepRunner-8's own track gets the MPC's drum pad layout. Pads 1-8 play tracks T1-T8, with your velocity.
 
-| Track | Note (pad) | CC 1–5 | CC 6 | CC 7 | CC 8 | Pan CC |
-|---|---|---|---|---|---|---|
-| T1 | 36 (A01) | 20–24 | 46 | 54 | 19 | 30 |
-| T2 | 37 (A02) | 25–29 | 47 | 55 | 35 | 31 |
-| T3 | 38 (A03) | 85–89 | 48 | 56 | 41 | 90 |
-| T4 | 39 (A04) | 102–106 | 49 | 57 | 62 | 117 |
-| T5 | 40 (A05) | 107–111 | 50 | 58 | 63 | 118 |
-| T6 | 41 (A06) | 112–116 | 51 | 59 | 12 | 119 |
-| T7 | 42 (A07) | 14–18 | 52 | 60 | 13 | 3 |
-| T8 | 43 (A08) | 80–84 | 53 | 61 | 92 | 9 |
+- While the MPC is not recording, hitting a pad also **selects** its track.
+- **SHIFT + pad** (the MPC's SHIFT) only selects the track, without a sound. It works after a SCAN.
+- The pads play only StepRunner-8's target, even when other tracks are armed. Pads on other tracks work as always.
 
-All 72 numbers are different, so all eight tracks can share one MIDI channel. None of them is a controller MPC or a
-MIDI device acts on by itself (bank select, modulation, volume, pan, expression, pedals, RPN/NRPN, channel mode).
-CC 1–8 numbers can be changed in TRACK SETUP. CREATE DEFAULT MAP maps CC 6 and CC 7 to the pad's Send 3 and
-Send 4; CC 8 has no default mapping (map it with MPC's MIDI learn). Every MIDI "undefined" number is used by CC 1–7 and
-pan, so CC 8 uses numbers MPC does not act on by itself: General Purpose 4 (19), the LSBs of the undefined 3, 9, 30, 31
-(35, 41, 62, 63), Effect Control 1 / 2 (12, 13) and Effects 2 Depth (92).
+The layout switches on a moment after StepRunner-8's screen is first opened. If the pads still look melodic, select
+another track and come back.
 
-FETCH CC VALUES reads the **saved** project: after changing a pad on the MPC (pan, cutoff, sends …), save the project,
-then tap FETCH CC VALUES. For the pad parameters CREATE DEFAULT MAP maps, it reads the pad's own value.
+### Recording
 
-All tracks start on MIDI channel 1 with velocity 100, gate 1 step, length 16 and speed 1X.
+Press **REC** or **OVERDUB** on the MPC and play the pads: each hit becomes a trig on the nearest step of its track, with
+your velocity as a lock. A red **REC PADS** lamp above the page buttons shows that recording is on.
 
-### 12.2 What is sent
-
-When a step plays, StepRunner-8 sends, in this order:
-
-1. the step's CC locks;
-2. its pan lock;
-3. the note (Note Off follows after the length).
-
-A step without locks sends only the note.
-
-The MIDI port is **StepRunner-8**. A second StepRunner-8 in the same project uses the port **StepRunner-8 2**, and so on.
-
-### 12.3 Base values
-
-- **Base OFF** (default): a CC lock stays in effect until another lock of that CC changes it.
-- **Base set:** the step after a locked step sends the base value, so the lock affects only its own step. Use
-  FETCH CC VALUES to take the base values from the pads' current settings, or TRACK VALUES to set them by hand.
+- Both buttons add to what is there; REC does not erase the pattern. UNDO takes back what you recorded.
+- StepRunner-8's track must be the selected track.
+- While you play StepRunner-8's pads, the MPC does not record on other armed tracks that pads can play. So a keyboard cannot
+  be recorded onto another armed track in the same take. Armed audio tracks record as always.
+- Tracks that EUCLIDIAN generates are not written to.
 
 ---
 
-## 13. Undo, saving and limits
+## 13. PRINT
+
+**PRINT** (on PATTERN EDIT) writes what StepRunner-8 plays into the target's own track, as notes and automation. The panel
+shows the target track, the length of the pattern and the length of the MPC sequence.
+
+![PRINT](manual/print.png)
+
+| Button | What it does |
+|---|---|
+| **CLIP** | Makes a clip in the first empty slot of the track. It never overwrites a clip that has notes. |
+| **ARRANGEMENT** | Fills all bars of the active sequence |
+| **BACK** | Closes the panel |
+
+- A clip is as long as it takes for all tracks to line up again, at most 16 bars.
+- If the pattern is longer than fits, or if there are notes in the way in the arrangement, StepRunner-8 asks first.
+- Step conditions are printed as they play. Probability is rolled once and then fixed.
+- Muted tracks and the PERFORM pads are not printed; PERFORM ALL's offsets are.
+- Only parameters of the target track are printed. The message says how many links were left out.
+- After printing, StepRunner-8 mutes its own tracks, so that nothing plays twice. While the MPC plays, a new clip is
+  launched and StepRunner-8 hands over when it begins.
+- **Known limit:** a clip printed while the MPC is stopped may not start with the next PLAY. Launch it by hand.
+- The MPC's UNDO takes a print back (two steps for a clip).
+
+PRINT needs a track of the MPC itself as the target and one of the versions in [16](#16-mpc-os-versions).
+
+---
+
+## 14. Presets
+
+Tap **PRESET** at the top of StepRunner-8's screen, on the MPC's own bar:
+
+![The preset folders](manual/presets.png)
+
+| Folder | What is in it |
+|---|---|
+| **Init** | An empty StepRunner-8 |
+| **Default Maps** | No notes, but links for all eight tracks. *Default Drum Program*: Tuning, Filter Cutoff, Filter Resonance, Drum FX 1-3, Send 1, Send 2. *Default Drum Synth*: Tune, Model, Click, Noise, Sweep, Diffuser Send, Delay Send, Reverb Send. |
+| **Drum Program** | 16 genres for drum programs |
+| **Drum Synth** | The same 16 genres for DrumSynth Multi, with fewer moving parameters to save CPU |
+
+- The genres are Techno (Peak, Hypnotic, Broken), Minimal, Progressive, Melodic House, Deep House, House Classic, Tech House, Afro
+  House, Electro, Breakbeat, UK Garage, Drum and Bass, Trap and Boom Bap. The number in the name is the suggested tempo;
+  StepRunner-8 does not change the MPC's tempo.
+- PATTERN 1-4 hold the main pattern, a variation, a break and a peak.
+- T1-T8 are kick, snare, closed hat, open hat, clap, tom / percussion, percussion and crash. Drum kits with another order on
+  pads A01-A08 will sound different.
+- A preset takes the target you already use if it is of the right kind, otherwise the first one it finds. If it says
+  *Needs a drum kit, SCAN*, add one to the project and tap SCAN.
+
+---
+
+## 15. Undo, saving and limits
 
 ### Undo and redo
 
 - Up to 100 undo steps. A knob sweep counts as one step.
 - Covered: steps, locks, track settings, random and clear buttons, pastes, COMMIT and state recalls.
-- Not covered: mutes, effect pads, pattern store/clear, and the states a PASTE PTN or CLEAR replaces or deletes.
+- Not covered: links, mutes, effect pads, pattern store/clear, and the states a PASTE PTN or CLEAR replaces or deletes.
 - Loading another pattern clears the history.
 
 ### Saved with the MPC project
 
-- Saved: all patterns with their states, mutes, the FILL pad, the CREATE DEFAULT MAP target, and the screen you were on.
+- Saved: all patterns with their states, the target and all links, mutes, the FILL pad, and the screen you were on.
 - Not saved: the undo history, the clipboards and the effect pads.
 
 ### Limits and tips
@@ -560,7 +593,26 @@ The MIDI port is **StepRunner-8**. A second StepRunner-8 in the same project use
 - 8 tracks, 64 steps per track, 8 patterns, 8 states per pattern (64 in all).
 - Pages do not follow the play-head; watch the bar on the page buttons.
 - 1ST and A:B count from the start of the MPC sequence: start playback from the beginning to hear them as intended.
-- A log for troubleshooting is kept on the MPC in `/tmp/steprunner8.log`.
+- A log for troubleshooting is kept on the MPC in `steprunner8.log` in the plugin's own folder (if that cannot be written: `/tmp`).
+
+---
+
+## 16. MPC OS versions
+
+StepRunner-8 2.0.0 needs MPC OS 3.10.1 or later. It was tested on an MPC Live (first generation) with MPC OS 3.11.0.12.
+
+Some features reach into the MPC's own tracks, and only work on 32-bit MPCs with **MPC OS 3.11.0.12** or **3.10.1.12**:
+playing and linking the MPC's own tracks (drum programs, DrumSynth, keygroups, Akai / AIR plugins), the pads, recording
+with REC and OVERDUB, the MPC's SHIFT button, and PRINT. Nothing in the MPC's files or settings is changed.
+
+On any other version, and on 64-bit models, StepRunner-8 leaves those tracks alone:
+
+- It still sequences, and it still links to plugins from the `VST2 Plugins` folder.
+- Its notes and unlinked CC lanes go out through a MIDI port named **StepRunner-8**. Set the track's MIDI input to it.
+- STEP EDIT has its own **SHIFT** button on the screen.
+
+MPC OS 3.10.1 and the 64-bit build have not been tested. On 3.10.1 the presets appear as *Kit: …* and *Synth: …*, and
+StepRunner-8's own track should have no clips, because their notes would count as pad hits.
 
 ---
 
