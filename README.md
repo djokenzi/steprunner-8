@@ -5,7 +5,9 @@ drum program, DrumSynth or another plugin, and moves their parameters step by st
 
 Version 2 is built with the official MPC Plugin SDK. **Tested on an MPC Live (first generation) with MPC OS 3.11.**
 
-![StepRunner-8 on the MPC screen](docs/screenshots/steprunner-8.png)
+[![Watch the StepRunner-8 video on YouTube](docs/screenshots/video.png)](https://youtu.be/BpxI2Xapxe0)
+
+**[Watch the video](https://youtu.be/BpxI2Xapxe0)** (1:39): SCAN, presets, step locks, Euclidean, PERFORM, PRINT and the Theme Editor.
 
 ## New in version 2
 
